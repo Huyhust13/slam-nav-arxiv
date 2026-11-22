@@ -2,34 +2,34 @@
 
 Tự động cập nhật mỗi tuần các bài arXiv mới về SLAM / Localization / Navigation / Semantic maps, lọc và chấm điểm theo `research_profile.md` + `config.yaml`. Digest đầy đủ: [`digest/latest.md`](digest/latest.md).
 
-**Cập nhật: 2026-W46** · tổng số bài trong kho: 88
+**Cập nhật: 2026-W47** · tổng số bài trong kho: 158
 
 ## Số bài theo topic
 | Topic | Tuần này | TB 4 tuần trước | Δ |
 |---|---:|---:|---:|
-| SLAM | 19 | – | – |
-| Localization | 22 | – | – |
-| Navigation | 14 | – | – |
-| Semantic & Language Maps | 17 | – | – |
-| VLN & Embodied Nav | 8 | – | – |
-| Failure & Safety | 5 | – | – |
-| Mobile Manipulation | 11 | – | – |
+| SLAM | 16 | 19.0 | -16% |
+| Localization | 15 | 22.0 | -32% |
+| Navigation | 19 | 14.0 | +36% |
+| Semantic & Language Maps | 6 | 17.0 | -65% |
+| VLN & Embodied Nav | 13 | 8.0 | +62% |
+| Failure & Safety | 2 | 5.0 | -60% |
+| Mobile Manipulation | 6 | 11.0 | -45% |
 
 ## Top 15 tuần này
 | # | Score | Title | Code |
 |---:|---:|---|---|
-| 1 | 29.0 | [Online Geometric Consistency Assessment of LiDAR Measurements via Recursive Bayesian Comparison](https://arxiv.org/abs/2611.10566) |  |
-| 2 | 23.0 | [When to Trust the BIM: Identifiability-Aware LiDAR-Inertial--BIM Fusion under As-Built Deviations](https://arxiv.org/abs/2611.09045) |  |
-| 3 | 22.0 | [Persistent Metric-Semantic Maritime Scene Memory from Open-Vocabulary 3D Scene Graphs](https://arxiv.org/abs/2611.13903) |  |
-| 4 | 20.0 | [HiPFuse: Real-Time LiDAR Semantic Segmentation for Robotic Perception on Edge Devices](https://arxiv.org/abs/2611.14025) | [link](https://github.com/haiyang2022/HiPFuse) |
-| 5 | 20.0 | [Reasoning-Aware Relational Representation Learning for Open-Vocabulary Scene Graph Generation](https://arxiv.org/abs/2611.13496) |  |
-| 6 | 15.0 | [RGB-D SLAM on the Edge: Benchmarking and Profiling RTAB-Map and ORB-SLAM3 on the Raspberry Pi 5](https://arxiv.org/abs/2611.16472) |  |
-| 7 | 15.0 | [GEMOR-GS: Global Extrinsic-calibration-refined Mapping and Online Relocalization for 3D Gaussian-Splatting SLAM](https://arxiv.org/abs/2611.13528) |  |
-| 8 | 14.0 | [AgriSense: Vision-Language Decision Support and Robotic Intervention in a Virtual Greenhouse Copy title](https://arxiv.org/abs/2611.16752) |  |
-| 9 | 14.0 | [IncR-3DSGG: Incremental Posed RGB Image Based 3D Scene Graph Generation via Privileged Depth Supervision](https://arxiv.org/abs/2611.15429) |  |
-| 10 | 14.0 | [Maze Runner: Autonomous Maze Navigation with Line-Based Localization and Control Barrier Functions](https://arxiv.org/abs/2611.12949) | [link](https://github.com/alvgaona/maze-runner) |
-| 11 | 14.0 | [An Integrated Open-Source Stack for Vision-Based Autonomous Navigation of Wheeled Rovers](https://arxiv.org/abs/2611.08100) |  |
-| 12 | 13.0 | [MessyNav: Zero-Shot Navigation via Manipulation in Messy Environments](https://arxiv.org/abs/2611.07417) |  |
-| 13 | 12.0 | [From Depth to Safe Depth: Uncertainty-Aware Monocular Perception for Mobile Robot Navigation](https://arxiv.org/abs/2611.13769) |  |
-| 14 | 12.0 | [DASH-SLAM: Calibration-Free Metric Monocular SLAM via Depth Scale Propagation](https://arxiv.org/abs/2611.10239) |  |
-| 15 | 11.0 | [QVS-LIVO RiskMap: Health- and Information-Aware View Selection for Multi-Camera LIVO and Off-Road Risk Mapping](https://arxiv.org/abs/2611.16205) | [link](https://github.com/zihanPan-HIT/QVS-LIVO) |
+| 1 | 23.0 | [Vision-Language Grounded Semantic Navigation for Autonomous Mobile Robots](https://arxiv.org/abs/2611.20558) |  |
+| 2 | 20.0 | [DGV-DLIVO: Degeneracy-Guided Visual Fusion for Direct LiDAR-Inertial-Visual Odometry in Degenerate Tunnel Environments](https://arxiv.org/abs/2611.22385) | [link](https://github.com/0RayZhang0/DGV-DLIVO) |
+| 3 | 18.0 | [Technical Report of Mobile Manipulator Robot for Industrial Environments](https://arxiv.org/abs/2611.22852) |  |
+| 4 | 18.0 | [SE(3)-LIVOM: Adaptive Multi-LiDAR-Inertial-Visual Odometry and Mapping](https://arxiv.org/abs/2611.22047) | [link](https://github.com/url-kaist/se3-livom-comfort) |
+| 5 | 14.0 | [Polygraph: Large-Scale Multi-Session Trajectory Optimization using Pose Graphs](https://arxiv.org/abs/2611.21163) |  |
+| 6 | 12.0 | [High-Precision Docking of Differential-Drive Mobile Robots Through LiDAR and Vision Collaboration](https://arxiv.org/abs/2611.24191) |  |
+| 7 | 12.0 | [EasyNav: A Modular Architecture for Real-Time Navigation Across Heterogeneous Robot Environments](https://arxiv.org/abs/2611.19894) |  |
+| 8 | 12.0 | [Fly as Instructed: Refining World-Action Policies for UAV Vision-Language Navigation](https://arxiv.org/abs/2611.22883) |  |
+| 9 | 12.0 | [Learning and Verifying Progress: Closed-Loop Agentic Planning with Progress-Enhanced Execution for Long-Horizon Vision-Language Navigation](https://arxiv.org/abs/2611.20676) |  |
+| 10 | 11.0 | [CoSphere-SLAM: Multi-Agent Panoramic Gaussian Splatting SLAM with Spherical Loop Closure](https://arxiv.org/abs/2611.22235) |  |
+| 11 | 11.0 | [Improving Zero-shot 3D Semantic Mapping in Offroad with Geometric Priors](https://arxiv.org/abs/2611.24696) |  |
+| 12 | 10.0 | [Bridging vision-language reasoning and learned control for legged navigation in the wild](https://arxiv.org/abs/2611.25215) |  |
+| 13 | 10.0 | [Sim-to-Real Room-Mediated Object-Goal Navigation with ROS 2 and Nav2](https://arxiv.org/abs/2611.19720) | [link](https://github.com/Matthew-K-Chua/rpv-ros2-bridge) |
+| 14 | 10.0 | [AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation](https://arxiv.org/abs/2611.24077) | [link](https://github.com/starsholic/AeroRSI) |
+| 15 | 10.0 | [VLAN: Vision-Language Accessible Navigation](https://arxiv.org/abs/2611.18346) | [link](https://github.com/InSAI-Lab/VLAN) |
