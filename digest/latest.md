@@ -1,350 +1,373 @@
-# Digest arXiv SLAM/Navigation — 2026-W47
-_Tạo lúc 2026-11-22 20:11 UTC · 70 bài mới · 40 bài điểm cao nhất bên dưới (ngưỡng ≥ 3)_
+# Digest arXiv SLAM/Navigation — 2026-W48
+_Tạo lúc 2026-11-29 21:10 UTC · 95 bài mới · 40 bài điểm cao nhất bên dưới (ngưỡng ≥ 3)_
 
 ## Số bài theo topic
 | Topic | Tuần này | TB 4 tuần trước | Δ |
 |---|---:|---:|---:|
-| SLAM | 16 | 19.0 | -16% |
-| Localization | 15 | 22.0 | -32% |
-| Navigation | 19 | 14.0 | +36% |
-| Semantic & Language Maps | 6 | 17.0 | -65% |
-| VLN & Embodied Nav | 13 | 8.0 | +62% |
-| Failure & Safety | 2 | 5.0 | -60% |
-| Mobile Manipulation | 6 | 11.0 | -45% |
+| SLAM | 19 | 17.5 | +9% |
+| Localization | 24 | 18.5 | +30% |
+| Navigation | 14 | 16.5 | -15% |
+| Semantic & Language Maps | 16 | 11.5 | +39% |
+| VLN & Embodied Nav | 16 | 10.5 | +52% |
+| Failure & Safety | 3 | 3.5 | -14% |
+| Mobile Manipulation | 9 | 8.5 | +6% |
 
 
 ## Bài điểm cao (đọc kỹ)
-### 1. Vision-Language Grounded Semantic Navigation for Autonomous Mobile Robots
-- **2611.20558** · 2026-11-16 · score 23.0 · topics: Navigation, Semantic & Language Maps
-- Ravindran Vasoor Saravanan, Chittin Varunav Ravi, Madhumita Singh et al.
-- match: semantic map, ros2, indoor, autonomous mobile robot, vision-language, navigation
-- https://arxiv.org/abs/2611.20558
-- comment: 7 pages, 4 figures
-> Language-guided navigation enables mobile robots to interpret natural language commands and navigate toward user-specified targets in unstructured environments. However, integrating open-vocabulary visual perception with classical robotics pipelines for mapping and navigation remains a challenging problem. In this work, we present a complete ROS2-based system that combines frontier-based exploration, open-vocabulary object detection using Grounding DINO, depth-based 3D localization, and semantic mapping to enable end-to-end vision-language grounded navigation in simulation. The system accepts natural language commands such as ``go to the yellow box,'' detects candidate objects from RGB …
+### 1. DynaRC: Dynamics-Robust 4-D Radar Relocalization with Rate-Adaptive Sequence Matching
+- **2611.34453** · 2026-11-25 · score 15.0 · topics: Localization
+- Chuan Cao, Xingyi Li, Tianchen Deng et al.
+- match: relocalization, indoor, slam, odometry
+- https://arxiv.org/abs/2611.34453
+> Four-dimensional millimeter-wave radar measures radial velocity within a single scan and remains resilient under adverse weather and visibility. Yet sparse directional returns, moving objects and occlusion make place matching ambiguous. We propose DynaRC, a dynamics-robust framework encompassing single-frame retrieval and sequence relocalization. Doppler evidence separates static returns and masks motion-affected cells in a polar descriptor; median ring keys retrieve candidates. Its sequence variant, Seq_DynaRC, couples endpoint-anchored rate alignment and candidate-index voting with ordered verification to associate the latest scan under unequal map/query advancement, without odometry or …
 
-### 2. DGV-DLIVO: Degeneracy-Guided Visual Fusion for Direct LiDAR-Inertial-Visual Odometry in Degenerate Tunnel Environments
-- **2611.22385** · 2026-11-17 · score 20.0 · topics: SLAM
-- Junrui Zhang
-- match: degenera, lidar, odometry, real-world
-- https://arxiv.org/abs/2611.22385 · code: https://github.com/0RayZhang0/DGV-DLIVO
-> Reliable localization in long underground infrastructures remains a major challenge for autonomous inspection robots. In hydropower spillway tunnels and drainage galleries, repetitive geometric structures provide insufficient constraints along the tunnel axis, while weak texture and illumination variations further degrade visual estimation. Under this coupled degradation, existing LiDAR-inertial and visual-inertial odometry systems may lose the ability to recover continuous longitudinal motion. This paper presents DGV-DLIVO, a degeneracy-guided visual fusion for direct LiDAR-inertial-visual odometry for extreme tunnel environments. Instead of treating vision as a general complementary …
+### 2. GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM
+- **2611.32335** · 2026-11-24 · score 13.0 · topics: SLAM
+- Weicong Zhang, Yuan Huang, Yu Zheng et al.
+- match: lidar, jetson, slam, dataset
+- https://arxiv.org/abs/2611.32335 · code: https://github.com/InSAI-Lab/GOLD-SLAM
+- comment: The project repository is available at https://github.com/InSAI-Lab/GOLD-SLAM
+> Panoramic cameras capture nearly the entire spherical field of view in a single frame. However, the mismatch between this panoramic coverage and the field of view of LiDAR poses a substantial challenge for panoramic Gaussian splatting SLAM that relies on LiDAR depth priors. We introduce GOLD-SLAM, a Gaussian-splatting Omnidirectional LiDAR-Depth SLAM system that combines high-quality rendering with accurate geometric reconstruction. It performs tracking and mapping in the spherical domain and uses tracked visual features in regions without LiDAR coverage to improve pose estimation. To address insufficient coverage of newly observed surfaces and floating artifacts during incremental mapping, …
 
-### 3. Technical Report of Mobile Manipulator Robot for Industrial Environments
-- **2611.22852** · 2026-11-17 · score 18.0 · topics: SLAM, Navigation, Mobile Manipulation
-- Aria Dadnavi, Matin Jamshidi, Kian Khatibi et al.
-- match: industrial, mobile manipulat, jetson, slam, navigation, planning
-- https://arxiv.org/abs/2611.22852
-- comment: 25 pages, 22 figures, 4 tables. Technical report of Team Auriga's 2025 mobile manipulator (@Work) platform (Robotics and Intelligent Automation Laboratory, Shah
-> This paper presents the design and implementation of Auriga Robotics' mobile manipulator robot, developed at the Robotics and Intelligent Automation Laboratory, Department of Electrical Engineering, Shahid Beheshti University. Hereafter, this platform is referred to as the @Work Robot. The robot targets industrial tasks, with an emphasis on improving efficiency in repetitive or hazardous work environments. It uses a 4-wheel Mecanum drive for omnidirectional movement and a 5-degree-of-freedom manipulator arm with a 3D-printed gripper for object handling and navigation. The electronics consist of custom PCB boards built around ESP32 microcontrollers, together with an NVIDIA Jetson Orin NX …
+### 3. Confidently Lost: Silent Failure and Edge Deployment of Dense Visual SLAM under Photon Starvation
+- **2611.30173** · 2026-11-23 · score 13.0 · topics: SLAM, Localization
+- Shrikrishna Bhagirath Rajule, Srinath Neelamagam, Aniket Bera
+- match: relocalization, edge deploy, slam
+- https://arxiv.org/abs/2611.30173
+- comment: 8 pages, 7 figures. Submitted to IEEE ICRA 2027
+> Dense visual SLAM built on learned two-view geometry is evaluated in good light; in low light it fails silently. Two frames of 9-level quantized noise, no scene at all, give MASt3R-SLAM's network a cross-view geometric self-consistency of 0.936; a real dark frame pair gives 0.935. Starved of structure, the network invents the same geometry for both views and the system trusts the agreement: on a dark sequence it consumes 1,605 frames, emits 7 keyframes, rejects no factor-graph edges and reports full frame rate, while over 95% of the correspondences it accepts violate the ground-truth epipolar geometry. One inflated statistic is read by two subsystems against thresholds in opposite …
 
-### 4. SE(3)-LIVOM: Adaptive Multi-LiDAR-Inertial-Visual Odometry and Mapping
-- **2611.22047** · 2026-11-17 · score 18.0 · topics: SLAM
-- Gunhee Shin, Seungjae Lee, Daebeom Kim et al.
-- match: pose graph, lidar, ros 2, odometry, dataset
-- https://arxiv.org/abs/2611.22047 · code: https://github.com/url-kaist/se3-livom-comfort
-- comment: 3 pages, 2 figures, 2 tables. Overall winner of the COMFORT Challenge, IROS 2026 Workshop on Data in Field Robotics. Code: https://github.com/url-kaist/se3-livo
-> This paper presents SE(3)-LIVOM, the overall winner of the COMFORT Challenge at IROS 2026. The challenge asks for the trajectory of a legged robot in the GrandTour dataset, whose scenes include collapsed buildings, construction sites and snowfields. SE(3)-LIVOM runs in real time on two LiDARs, one camera and an IMU. Its frontend extends SE(3)-LIO to multiple LiDARs and a camera. Adaptive downsampling keeps the time per scan near 35 ms within and across scenes. An online backend corrects drift with a plane bundle adjustment over submaps and an incremental pose graph. With a single configuration for all scenes, the system reaches an average ATE of 1.40 cm on the six test scenes. The code is …
+### 4. Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution
+- **2611.34655** · 2026-11-25 · score 13.0 · topics: VLN & Embodied Nav, Mobile Manipulation
+- Yusen Feng, Zixi Kang, Zhijun Yin et al.
+- match: mobile manipulat, vision-language, navigation, benchmark, real-world
+- https://arxiv.org/abs/2611.34655
+> Dexterous mobile manipulation is essential for robots to perform useful tasks in complex, unstructured environments. However, existing systems face two challenges. First, navigation remains too coarse for downstream manipulation, which often requires a precise base position and approach orientation rather than merely reaching a meter-scale goal region. Second, navigation and manipulation are commonly trained in isolation, lacking a feedback loop that enables the two capabilities to co-evolve. These limitations prevent current systems from reliably executing long-horizon dexterous mobile-manipulation tasks in real-world environments. To address them, we introduce Nav4Manip, a bidirectionally …
 
-### 5. Polygraph: Large-Scale Multi-Session Trajectory Optimization using Pose Graphs
-- **2611.21163** · 2026-11-16 · score 14.0 · topics: SLAM
-- Petar Lukovic, Tian Yi Lim, Marc Pollefeys et al.
-- match: pose graph, indoor, odometry
-- https://arxiv.org/abs/2611.21163
-> Robots, vehicles, and wearable devices often traverse the same environment many times. Each pass produces its own trajectory from onboard visual or visual-inertial odometry. These trajectories are locally accurate but drift over time and live in unrelated coordinate frames. Turning many such independent trajectories into one globally consistent set is the large-scale multi-session trajectory optimization problem. Existing solutions largely work offline. All sessions must be available up front, one session is fixed as the reference frame, and a single fused map is then optimized. This paper presents Polygraph, a multi-session trajectory optimization pipeline that processes sessions online, …
+### 5. Seeing to Drive on a Single Board: Attention-Free Depth for Onboard Robot Navigation
+- **2611.32718** · 2026-11-24 · score 12.0 · topics: SLAM, Navigation
+- Itai Mizlish, Boaz Ben-Moshe
+- match: raspberry, foundation model, slam, odometry, navigation, planning
+- https://arxiv.org/abs/2611.32718 · code: https://github.com/itaim18/DANIEL
+- comment: 13 pages, 14 figures, 5 tables. Code, models and data: https://github.com/itaim18/DANIEL
+> A small ground robot can carry one camera and a few watts of compute, but the depth foundation models that could turn that camera into a range sensor are vision transformers sized for GPUs. We bring one to a Raspberry Pi 5 with the Hailo-8L, an accelerator that runs every layer in integer arithmetic, attention included. Quantised for it, Depth Anything V2 loses large parts of the scene, and we measure why: at 449 tokens, 91% of softmax weights fall below one int8 step while carrying 17-33% of the attention mass. Our answer is to distil, not quantise. An attention-free ResNet-34 U-Net student of Depth Anything V2-Large (24.5M parameters) runs at 27.1 FPS on the chip, its int8 output matches …
 
-### 6. High-Precision Docking of Differential-Drive Mobile Robots Through LiDAR and Vision Collaboration
-- **2611.24191** · 2026-11-18 · score 12.0 · topics: Localization
-- Zaide Zhang, Zheyuan Zhang
-- match: apriltag, lidar, navigation
-- https://arxiv.org/abs/2611.24191
-> Precise docking requires a differential-drive robot to correct lateral offset through coupled rotation and translation within a short approach distance. We combine global navigation with terminal control using complementary LiDAR and visual observations. A line fitted to the cabinet front gives normal distance and heading. An AprilTag identifies the workstation; intersecting its center ray with the LiDAR plane determines tangential position. Taught observations define the docking reference and can cancel repeatable fixed biases under unchanged mounting and geometry. Lateral pre-alignment and continuous visual servoing coordinate the approach, with predictive stopping to account for …
+### 6. How Well Do Vision-Language Scene Graphs Serve as Memory for Embodied Question Answering?
+- **2611.34745** · 2026-11-25 · score 12.0 · topics: Semantic & Language Maps
+- Divyansh Pandey, Shubh Garg, Vedant Khandelwal et al.
+- match: scene graph, vision-language
+- https://arxiv.org/abs/2611.34745
+- comment: Accepted at the HOUR workshop, WACV 2027 (non-archival). 16 pages (4-page main paper, references, supplementary material), 9 figures, 22 tables. Divyansh Pandey
+> Embodied QA needs memory, but answer accuracy mixes retained evidence, reading errors and question priors. For a simulated multi-room scene-graph pipeline we define answerability: the fraction of questions a fixed rule-based reader answers correctly from the graph alone. The baseline recovers 24.1% of visible object types and its room labels flicker. Four targeted repairs double recall, raise answerability from 27.2% to 37.4%, and improve retrained QA from 71.4% to 75.9%, yet better object F1 can lower answerability. A question-type prior beats this reader on every predicted graph. In one real-video test, graph memory lowers accuracy. These exploratory findings favour scoring retained …
 
-### 7. EasyNav: A Modular Architecture for Real-Time Navigation Across Heterogeneous Robot Environments
-- **2611.19894** · 2026-11-15 · score 12.0 · topics: Navigation
-- Francisco Martín Rico, Francisco Miguel Moreno, Juan Sebastián Cely Gutiérrez et al.
-- match: lidar, ros 2, indoor, navigation, planning
-- https://arxiv.org/abs/2611.19894
-- comment: 9 pages, 4 figures, 3 tables. Code: https://github.com/EasyNavigation
-> Most robot navigation stacks implicitly bind mapping, localization, planning, and control to specific representations and data flows, yielding architectures hard to extend, compare experimentally, or reason about end-to-end timing. This is critical in heterogeneous scenarios, where multiple spatial representations, sensing modalities, and coordinate frames coexist and evolve at different rates. This paper presents a navigation architecture centered on an explicit, shared navigation state that serves as the sole interaction interface between modular components. Constraining mapping, localization, planning, and control to operate over this shared state enables interchangeable, …
+### 7. SpatialArena: Where Do Geometric Foundation Models Stand?
+- **2611.32816** · 2026-11-24 · score 11.0 · topics: SLAM
+- Yu Chen, Haosen Yang, Su Ee Tan et al.
+- match: indoor, foundation model, slam, dataset
+- https://arxiv.org/abs/2611.32816
+- comment: Technique Report, MVP Lab; 61 pages
+> 3D perception is shifting from task-specific pipelines to geometric foundation models: monocular depth networks, feed-forward 3D/4D reconstruction models, and vision--language models that predict geometry. However, their progress cannot be measured reliably. Published numbers are not comparable, because every paper samples frames, sets resolutions, and selects test splits differently. They are not robust because the alignment required for every up-to-scale prediction can outweigh the gap between models: fitting depth in the wrong space nearly triples its error, and standard trajectory alignment understates the error of failing methods by up to $2.6\times$. And they rarely cover long …
 
-### 8. Fly as Instructed: Refining World-Action Policies for UAV Vision-Language Navigation
-- **2611.22883** · 2026-11-17 · score 12.0 · topics: VLN & Embodied Nav
-- Zhexuan Zhou, Yanke Sun, Yuhan Zong et al.
-- match: indoor, vision-language, navigation, real-world
-- https://arxiv.org/abs/2611.22883
-> Natural language-guided UAV navigation enables intuitive human-robot interaction and flexible autonomous flight in complex environments. However, reliable navigation requires accurate instruction following, continuous task progress tracking, and safe obstacle avoidance, which remain challenging for existing world-action models that primarily focus on action prediction. To address these limitations, we propose a world-action learning framework that integrates three complementary mechanisms: a language-conditioned action interface with targeted post-training for instruction-responsive motion, recurrent instruction-consumption prediction to track task progress and determine termination, and …
+### 8. SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems
+- **2611.29912** · 2026-11-23 · score 11.0 · topics: Localization, Semantic & Language Maps
+- Jiarui Guo, Jinkai Zhang, Yuanhong Yu et al.
+- match: relocalization, scene graph, navigation, benchmark
+- https://arxiv.org/abs/2611.29912
+- comment: 18 pages, 8 figures. Project page: https://zju3dv.github.io/SuperNav-1.5/
+> This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or image--text records. However, dense scene-graph representations impose substantial reasoning and context overhead on multimodal large language models, while image--text records cannot be directly converted into executable geometric routes. To address these limitations, we propose SuperNav-1.5, an agentic navigation system equipped with a structured spatial memory constructed by the agent. The memory consists of an area-segmented occupancy map annotated with agent-maintained, map-grounded memory …
 
-### 9. Learning and Verifying Progress: Closed-Loop Agentic Planning with Progress-Enhanced Execution for Long-Horizon Vision-Language Navigation
-- **2611.20676** · 2026-11-16 · score 12.0 · topics: VLN & Embodied Nav
-- Kangjie Zhou, Sukai Wang, Yuhan Xiao et al.
-- match: vision-language, navigation, planning, dataset, real-world
-- https://arxiv.org/abs/2611.20676
-> Long-horizon vision-language navigation (VLN) requires agents to track instruction progress and recover from local errors before they propagate across subtasks. However, executors trained on expert trajectories encounter policy-induced state shifts during deployment, and their stop signals do not reliably indicate subtask completion. We introduce Learning and Verifying Progress for VLN (LeaP-VLN), an agentic VLN system that couples progress-aware execution with independent progress verification through plan--execute--verify--recover cycles. LeaP-VLN leverages progress both explicitly, through a progress verifier that verifies subtask completion before the agent advances and triggers …
+### 9. xFORM: Accelerating Fixed-Lag LiDAR Odometry with Exact Factor Compression
+- **2611.34053** · 2026-11-25 · score 10.0 · topics: SLAM
+- Ruogu Li, Easton R. Potokar, Michael Kaess
+- match: lidar, odometry, planning, dataset
+- https://arxiv.org/abs/2611.34053
+> Light Detection and Ranging (LiDAR) sensors are increasingly popular for state estimation because of their precision, long range, and high measurement rate. Unfortunately, LiDAR Odometry (LO) systems incur substantial computational cost when processing large point clouds, particularly those that jointly refine a window of scan poses. While our prior LO work FORM is real-time, the costs of feature extraction, correspondence search, and the evaluation and linearization of residuals during pose optimization can introduce significant latency. This latency makes downstream tasks such as control and path planning difficult. To overcome this, we present xFORM, which accelerates the three stages of …
 
-### 10. CoSphere-SLAM: Multi-Agent Panoramic Gaussian Splatting SLAM with Spherical Loop Closure
-- **2611.22235** · 2026-11-17 · score 11.0 · topics: SLAM
-- Qi Shao, Zhihao Cao, Shuhao Zhai et al.
-- match: pose graph, warehouse, slam, benchmark
-- https://arxiv.org/abs/2611.22235
-- comment: 9 pages, 4 figures, 7 tables. Project website: https://cosphere-slam.github.io
-> Dense collaborative mapping is essential for search and rescue, building inspection, and warehouse automation, where panoramic cameras capture the entire surroundings in a single frame. Unlike pinhole agents that share views only at similar headings, panoramic agents observe overlapping scenes at any 3D orientation, yet searching full rotations also produces mutually consistent false loop closures across distinct symmetric rooms. Moreover, continuous monocular scale drift splits rigidly merged maps at revisited surfaces, while depth noise at short baselines distorts loop translation directions. To address these challenges, we propose CoSphere-SLAM, the first multi-agent Gaussian splatting …
+### 10. Instant-LIVO: Efficient LiDAR-Inertial-Visual Odometry with Compact Geometry and a Bounded Single-Reference-Frame Map
+- **2611.27633** · 2026-11-20 · score 10.0 · topics: SLAM
+- Xinrui Wang, Ziwei Lan, Wenbin He et al.
+- match: lidar, odometry, benchmark
+- https://arxiv.org/abs/2611.27633 · code: https://github.com/Faker-0714/Instant-LIVO.git
+> LiDAR-Inertial-Visual Odometry (LIVO) is a fundamental technology for autonomous systems; however, deployment on resource-constrained platforms remains challenging due to physical limitations. This paper presents Instant-LIVO, a tightly coupled, high-speed, real-time LIVO system. The system introduces a compact geometric map based on spatial-hashed OctVox and accelerates local-neighborhood retrieval and plane fitting through cache-assisted heuristic staged K-nearest-neighbor searches. It also employs a bounded single-reference-frame visual map that adaptively updates the reference frame according to the tracking status, while using Schmidt-type uncertainty-aware photometric fusion to …
 
-### 11. Improving Zero-shot 3D Semantic Mapping in Offroad with Geometric Priors
-- **2611.24696** · 2026-11-18 · score 11.0 · topics: Navigation, Semantic & Language Maps
-- Eerik Alamikkotervo, Risto Ojala
-- match: semantic map, foundation model, navigation, dataset
-- https://arxiv.org/abs/2611.24696
-> Semantic 3D mapping is a powerful representation that enables platform agnostic mobile robot navigation in challenging offroad conditions. Current vision foundation models can accurately predict semantics zero-shot on structured scenes but performance is compromised in natural environments. On the other hand, 3D point clouds encode valuable information for discriminating semantics in scenarios where vision foundation models fail. In this work, we propose fitting a sphericity-elevation distribution for each semantic class to act as geometric anchor. Only the points with the most confident vision foundation model predictions are considered when fitting to produce high quality geometric prior …
+### 11. Mem-X: A Memory-Dependent Cross-Episode Benchmark for Vision-and-Language Navigation
+- **2611.27166** · 2026-11-20 · score 10.0 · topics: Localization, VLN & Embodied Nav
+- Zhikang Shi, Yuk Tung Samuel Fang, Hongyu Ding et al.
+- match: relocalization, navigation, benchmark
+- https://arxiv.org/abs/2611.27166 · code: https://github.com/NJU-R-L-Group-Embodied-Lab/Mem-X
+- comment: 9 pages, 3 figures. Submitted to IEEE International Conference on Robotics and Automation (ICRA 2027)
+> Long-term memory enables embodied agents to reuse past observations across tasks. However, existing cross-episode vision-and-language navigation (VLN) benchmarks often leave it unclear whether successful navigation relies on historical memory or current exploration. We introduce Mem-X, a benchmark designed to evaluate memory-dependent cross-episode VLN. Mem-X organizes episodes into sessions in which subsequent instructions refer to objects or routes encountered in earlier episodes. Its three levels evaluate historical-object recall, in-memory localization and episodic indexing, and off-memory relocalization and historical-route reproduction. For the latter two levels, agents receive …
 
-### 12. Bridging vision-language reasoning and learned control for legged navigation in the wild
-- **2611.25215** · 2026-11-18 · score 10.0 · topics: Navigation
-- Takahiro Miki, Robin Schmid, Manthan Patel et al.
-- match: vision-language, navigation, planning, real-world
-- https://arxiv.org/abs/2611.25215
-- comment: 42 pages, 6 figures, 15 supplementary figures. Author's version of the article published in Science Robotics. Project page: https://roam-hiking.github.io
-> Autonomous navigation in diverse real-world environments remains one of the greatest challenges in robotics. It demands both robust low-level motion control to handle diverse terrain and high-level reasoning to interpret environmental cues. We present ROAM (Robust Open-world Autonomous Mobility), a system that enables legged robots to perform kilometer-scale navigation in complex alpine and urban settings. ROAM combines the world knowledge of a Vision-Language Model (VLM), pre-trained on internet-scale data, with robust locomotion and local planning policies learned in simulation via reinforcement learning (RL). The VLM provides common-sense reasoning and semantic interpretation of the …
+### 12. MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators
+- **2611.29913** · 2026-11-23 · score 10.0 · topics: Mobile Manipulation
+- Adam Kan, Jason Jingzhou Liu, Jiahui Yang et al.
+- match: mobile manipulat, planning, benchmark, real-world
+- https://arxiv.org/abs/2611.29913
+- comment: Website: https://adamhkan.com/moma-nmp/
+> Mobile manipulators operating in homes and other complex environments must coordinate their base and arm over long horizons, navigating around obstacles, through narrow passages, and between constrained workspaces. Neural motion planners can provide fast closed-loop planning from partial observations, but scaling them to room-sized environments is difficult because generating high-quality training trajectories is itself a challenging motion-planning problem. To address this, we introduce MoMa-DemoSmith, a demonstration-generation pipeline that separates the problem into global path discovery for large complex scenes and local motion refinement for collision avoidance. This key separation …
 
-### 13. Sim-to-Real Room-Mediated Object-Goal Navigation with ROS 2 and Nav2
-- **2611.19720** · 2026-11-15 · score 10.0 · topics: Navigation, VLN & Embodied Nav
-- Matthew Chua, Adam Scicluna, Gavin Paul
-- match: ros 2, navigation, real-world
-- https://arxiv.org/abs/2611.19720 · code: https://github.com/Matthew-K-Chua/rpv-ros2-bridge
-- comment: 9 pages. Accepted to ACRA (Australasian Conference on Robotics and Automation) 2026
-> Although object-goal navigation (ObjectNav) approaches are usually evaluated in simulation, which offers scale and repeatable environments, real-world deployments are rarely examined beyond feasibility demonstrations. This paper presents the deployment of Room-Mediated Co-occurrence, an ObjectNav policy that reasons over Room Probability Vectors (RPVs), on two robotic platforms (Boston Dynamics Spot and Clearpath Robotics TurtleBot 4) through a robot-agnostic ROS 2 bridge. We study how these semantic priors generalise to physical environments and describe the adaptations required to transfer RPV from simulation to hardware, covering sensing, localisation, and the action interface. Across 66 …
+### 13. Does Research-Paper Context Improve LLM-Generated Quadruped Navigation? An Exploratory Simulation Study
+- **2611.32381** · 2026-11-24 · score 9.0 · topics: Navigation
+- Barnabas Juhasz, Rolf Pfister
+- match: llm, navigation, planning
+- https://arxiv.org/abs/2611.32381
+- comment: 10 pages, 4 figures, 6 tables
+> Large language models can write competent robot navigation code, but not only does the research on the topic advance, a model may also, due to the volume of findings, fail to recall relevant findings and apply them to the task at hand. In this work, we test whether providing particular research papers as context improves the LLM-written navigation code for the Go2 quadruped, with the LLM (Claude Opus 5) and locomotion policy frozen. Specifically, we compare the navigation controllers the LLM writes when provided with and without particular papers across three settings: behavior trees, navigators edited from a shared base, and controllers written from scratch. When a maze's shortest route is …
 
-### 14. AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation
-- **2611.24077** · 2026-11-18 · score 10.0 · topics: VLN & Embodied Nav
-- Shiwei Wu, Yuwen Pan, Zhi Li et al.
-- match: vision-language, navigation, planner
-- https://arxiv.org/abs/2611.24077 · code: https://github.com/starsholic/AeroRSI
-- comment: 8-page main paper with references and supplementary material (15 pages); 5 figures, 13 tables. Code: https://github.com/starsholic/AeroRSI Project page: https:/
-> Vision-language-action (VLA) models enable unmanned aerial vehicles (UAVs) to follow natural-language instructions, yet still fail frequently in closed-loop flight. Correcting these failures requires repairs, i.e., actions that avoid them at the states the policy itself reaches, which human pilots cannot label at scale and rule-based planners cannot supply reliably. In this paper, we present AeroRSI, a recursive self-improvement framework in which an aerial navigation policy iteratively learns from its own failures. Our key insight is that a failing policy should judge its own repairs by flying on from them. Judged in this way, its sampled actions and even rule-based proposals that hurt it …
+### 14. Navigent: A Geometry-Grounded Agentic Framework for Vision Language Navigation
+- **2611.34249** · 2026-11-25 · score 9.0 · topics: VLN & Embodied Nav
+- Xinyu Zhou, Weiren Cai, Yitong Chen et al.
+- match: vision language, navigation
+- https://arxiv.org/abs/2611.34249 · code: https://github.com/MarsLab-Navigent/Navigent
+> Vision-and-Language Navigation (VLN) with general-purpose multimodal large language models (MLLMs) offers a flexible alternative to task-specific navigation policies, while reliable long-horizon execution remains challenging. Agents must track navigation progress, detect discrepancies between commanded and actual motion, and recognize when movement has passed relevant landmarks or entrances. We present Navigent, an agentic VLN framework built around a frozen MLLM and a Geometry-Grounded Execution Critic (GEC). GEC performs two complementary checks: action-to-motion consistency, which evaluates measured displacement against commanded movement, and motion-to-landmark consistency, which tracks …
 
-### 15. VLAN: Vision-Language Accessible Navigation
-- **2611.18346** · 2026-11-13 · score 10.0 · topics: VLN & Embodied Nav
-- Jie Hu, Yu Zheng, Wenzhi Wu et al.
+### 15. Beyond Future Views: Exploring Future-State World Models for Vision-Language Navigation
+- **2611.27418** · 2026-11-20 · score 9.0 · topics: VLN & Embodied Nav
+- Kangyi Wu, Pengna Li, Yucheng Wang et al.
 - match: vision-language, navigation, benchmark
-- https://arxiv.org/abs/2611.18346 · code: https://github.com/InSAI-Lab/VLAN
-- comment: Accepted to NeurIPS 2026 Evaluations and Datasets Track. 25 pages, 17 tables, 6 figures. Code: https://github.com/InSAI-Lab/VLAN
-> Accessible mobility is user-conditioned rather than scene-intrinsic, as walkable paths for one embodiment are inaccessible to another. Yet, existing benchmarks evaluate traversability under a fixed and limited embodiment. We present Vision-Language Accessible Navigation (VLAN), containing 1,000 scenes, 20K navigation trajectories, and 160K keyframes across diverse lighting, environmental conditions, scene semantics, and path geometries. For each trajectory, VLAN provides embodiment-specific actions and accessibility features for legged and wheeled agents, including humanoid and quadruped robots and people with visual or mobility impairments, while everyday obstacles and accessibility labels …
+- https://arxiv.org/abs/2611.27418
+> Vision-Language Navigation(VLN) requires an embodied agent to follow language instructions through unseen 3D environments, where the target spaces often lie beyond the current observation. Navigation world models address this challenge by predicting future views either as pixels or latent representations, providing valuable look-ahead information for action decision. Both paradigms define the future primarily through what the agent may observe, raising a fundamental question: is predicting future views the ultimate form to represent the future for VLN? Cognitive studies show that the human hippocampus prospectively represents both future goals and intervening locations along planned routes. …
 
-### 16. sqrtVINS-Based 360 Visual-Inertial SLAM Systems: Hilti-Trimble SLAM Challenge 2026 Entry
-- **2611.20568** · 2026-11-16 · score 9.0 · topics: SLAM
-- Jungwoo Lee, Hogyun Kim, Jiwon Choi et al.
-- match: ros2, indoor, slam, odometry
-- https://arxiv.org/abs/2611.20568
-- comment: 2026 Hilti x Trimble SLAM Challenge at ICRA 2026 (2nd Place in the SLAM Category)
-> This report describes our submission to the 2026 Hilti-Trimble SLAM Challenge. The system is a 360-camera visual-inertial pipeline that uses only the provided dual-fisheye image streams and IMU measurements. First, raw images are preprocessed with low-light enhancement and static/dynamic masking, and then fed into a $\sqrt{\text{VINS}}$ frontend as the local odometry, with deep learning-based SuperPoint features, ELSED line segments, and LightGlue matching. The resulting trajectory is refined using a GTSAM-based backend that performs tightly-coupled factor graph optimization with SALAD global descriptor and visual bundle adjustment (BA). The backend performs local-to-global structureless …
+### 16. PROVE: Predict-to-Specify and Observe-to-Verify for Human-Aligned Evaluation of Mobile Manipulation
+- **2611.33733** · 2026-11-25 · score 9.0 · topics: Mobile Manipulation
+- Bowen Lyu, Yunan Liu, Liaoyuan Fan et al.
+- match: mobile manipulat, vlm
+- https://arxiv.org/abs/2611.33733
+> Judging open-world robot manipulation is hard because layouts, articulated fixtures, and valid goal configurations vary widely. On RoboCasa365, simulator predicates agree with human judgments on only 69.09\% of rollouts, and a frontier VLM judge on 86.12\%. We present \textbf{PROVE} (Predict-to-Specify, Observe-to-Verify), which first specifies what success should look like and then checks the outcome. PROVE refines success conditions from the instruction, the initial scene, a target-object reference image, and a generated goal image. The goal image only sharpens the conditions and never serves as evidence. On 6,500 human-annotated rollouts over 65 atomic actions, PROVE reaches …
 
-### 17. Beyond Appearance: Where Forest Visual Place Recognition Actually Fails
-- **2611.21996** · 2026-11-16 · score 9.0 · topics: Localization, Semantic & Language Maps
-- Blake Matheson, Ben McShanag, Isabella Moffat et al.
-- match: lidar, vision-language, place recognition, benchmark
-- https://arxiv.org/abs/2611.21996
-- comment: 10 pages, 6 figures, accepted to the Australasian Conference on Robotics and Automation (ACRA)
-> Visual place recognition (VPR) in forest environments remains challenging because repetitive vegetation, and changes in illumination, season, and viewpoint can make distinct places appear similar and revisited places appear substantially different. In this paper, we investigate whether temporal, linguistic, structural, and geometric context can improve on an appearance-only descriptor, and what limits each representation when it does not. Using MegaLoc as the appearance-based baseline on the WildCross benchmark, we evaluate score-space and descriptor-space sequence matching, vision-language captions and reranking, scene-graph representations, and depth-derived stem graphs across …
+### 17. Towards Closing the Performance Gap in Cross-Modal Place Recognition
+- **2611.34877** · 2026-11-25 · score 8.0 · topics: Localization
+- Ofer Idan, Dan Badur, Yoli Shavit
+- match: vision-language, navigation, place recognition, benchmark
+- https://arxiv.org/abs/2611.34877 · code: https://github.com/oferidan1/CrossPlace
+> Cross-modal place recognition (CMPR) matches natural language descriptions against databases of geo-tagged reference images, enabling localization without visual queries. Despite its potential for language-guided navigation, existing vision-language models lag far behind visual place recognition (VPR) baselines, even after task adaptation. Unlike general-purpose text-to-image retrieval, place recognition relies on subtle local cues to distinguish visually similar locations. We therefore hypothesize that a primary bottleneck in CMPR is capturing fine-grained correspondences between image regions and text details, which requires higher visual token granularity, strong text representation …
 
-### 18. BEV-Diffusion: Camera-Only Traversability Navigation with BEV Memory and Efficient Cross-Robot Adaptation
-- **2611.24155** · 2026-11-18 · score 9.0 · topics: Navigation
-- Iana Zhura, Timofei Kozlov, Dmitrii Plotnikov et al.
-- match: lidar, indoor, navigation, planner
-- https://arxiv.org/abs/2611.24155
-> Robot navigation requires both an understanding of the scene and an efficient adaptation to new robots, yet current methods rely on expensive LiDAR sensors, long mapping and modular pipelines. We present BEV-Diffusion, a camera-only model that learns a bird's-eye view (BEV) traversability map, its uncertainty and the path in a single network. A frozen DINOv2 backbone encodes consecutive RGB frames, which inverse perspective mapping and Bayesian fusion lift into the BEV, and a ranking loss keeps outdoor traversability graded rather than binary, separating asphalt from grass (median 0.94 vs. 0.75). On this map, a transformer denoiser generates polar waypoints in a few DDIM steps, and …
+### 18. Compact Vision-Language Navigation in Continuous Environmentsvia On-Policy Training and Route-Bearing Output
+- **2611.34561** · 2026-11-25 · score 8.0 · topics: VLN & Embodied Nav
+- Reshad Ul Karim, Syeda Maliha Tabassum, Md. Khalilur Rhaman et al.
+- match: vision-language, navigation
+- https://arxiv.org/abs/2611.34561
+> Instruction-following robots need navigation policies that reach high accuracy and remain inexpensive to train and to run on a single graphics processing unit (GPU). The most accurate vision-language navigation policies for continuous environments rely on language models with 4 to 8 billion parameters, long observation histories, and large auxiliary corpora. Two properties of the standard training setup limit smaller policies. Imitation labels cover the states that an expert visits, whereas the running policy reaches states that its own errors produce. In addition, an image-plane waypoint exists only while the route lies inside the camera view. We present \textbf{\paper}, a monocular …
 
-### 19. A Hierarchical Onboard Vision-Language-Navigation Framework for Aerial Robots in Complex Environments
-- **2611.23930** · 2026-11-18 · score 9.0 · topics: VLN & Embodied Nav
-- Yuze Wu, Mo Zhu, Xingxing Li et al.
-- match: vision-language, navigation, real-world
-- https://arxiv.org/abs/2611.23930
-- comment: 20 pages, 14 figures
-> Unmanned Aerial Vehicles (UAVs) are expected to achieve semantic reasoning, intelligent decision-making, and long-horizon navigation under strict onboard constraints. While recent foundation-model-driven approaches have shown promising progress toward this goal, existing methods remain limited by challenges in 3D data availability, trajectory feasibility, long-horizon reasoning, and computational efficiency in complex environments. To bridge these gaps, we propose VLN-AR, a hierarchical vision-language-navigation (VLN) framework for aerial robots. VLN-AR decouples multimodal reasoning and low-level control, enabling structured prediction of 3D pose commands and navigation intentions that …
-
-### 20. ZeroVLN: Learning to Navigate without Supervised Fine-Tuning of the VLM Brain
-- **2611.26414** · 2026-11-19 · score 8.0 · topics: VLN & Embodied Nav
-- Zixuan Huang, Yang Zhou, Guli Zhang et al.
+### 19. SkySearcher: High-Altitude Onboard VLM Reasoning for Aerial Semantic Search
+- **2611.34485** · 2026-11-25 · score 8.0 · topics: VLN & Embodied Nav
+- Giacomo Vianello, David Morilla-Cabello, Juan Dendarieta Serrano et al.
 - match: vlm, navigation, benchmark
-- https://arxiv.org/abs/2611.26414
-> Representative vision-language navigation (VLN) methods typically couple a vision-language model (VLM) brain with a learnable action head and fine-tune the VLM brain on navigation-domain data to predict geometric goals. However, such adaptation can substantially alter base VLM weights and degrade general visual capabilities. We introduce ZeroVLN, a slow-fast navigation framework that achieves effective navigation with zero navigation-domain SFT of the VLM brain. Rather than teaching the brain to predict geometric goals, we equip it with a semantic tool-calling interface for conveying movement decisions to an action expert in natural language. We first adapt the action expert to carry out …
+- https://arxiv.org/abs/2611.34485
+> Recent advances in Vision-Language Models (VLMs) have improved semantic and visual reasoning, enabling UAVs to search for open-vocabulary queries in unstructured environments at high altitude. However, existing systems mainly follow low-altitude strategies, focusing on close-range iterative exploration, requiring storage-intensive dense 3D metric-semantic reconstructions or relying on large cloud-serviced VLMs assuming constant internet access. We propose SkySearcher, an aerial semantic search navigation method designed for large outdoor scenes. SkySearcher integrates onboard VLM reasoning with a lightweight probabilistic representation that guides an information-driven exploration. The VLM …
 
-### 21. Single-Controller Teleoperation and Multimodal Dataset Generation for a Mobile Manipulator
-- **2611.24499** · 2026-11-18 · score 8.0 · topics: Mobile Manipulation
-- Fardien Azizi, Sitor Sla, Christiaan Peppelman et al.
-- match: mobile manipulat, dataset
-- https://arxiv.org/abs/2611.24499
-> Robot learning systems require synchronized, high-quality demonstrations that combine visual, proprioceptive, and action data. However, collecting such datasets with mobile manipulators is often slowed down by fragmented teleoperation interfaces and manual post-processing workflows. This paper presents an integrated framework for teleoperated multimodal data collection on a Clearpath Dingo-O mobile base equipped with a Kinova Gen3 Lite manipulator and an Intel RealSense RGB-D camera. The framework combines single-controller operation of the base, arm, and recording process with an automated ROS-based pipeline for data capture, image-quality filtering, temporal synchronization, …
+### 20. PoseVLN: Learning Geometric State Evolution for Vision-Language Navigation
+- **2611.32218** · 2026-11-24 · score 8.0 · topics: VLN & Embodied Nav
+- Pengyu Hou, Mingfei Han, Haihong Hao et al.
+- match: vision-language, navigation
+- https://arxiv.org/abs/2611.32218
+- comment: 26 pages, 6 figures, including appendix. Project page: https://houpengyu123.github.io/PoseVLN/
+> Vision-Language Navigation (VLN) requires an embodied agent to relate past experience, current spatial state, and future motion while following natural-language instructions. Recent approaches improve these capabilities through long-horizon memory, state-aware reasoning, and future prediction, yet these components are often modeled separately, leaving navigation state evolution insufficiently connected across time. We argue that camera pose provides a natural geometric representation for bridging past, present, and future states. Based on this insight, we propose PoseVLN, a pose-aware VLN framework that jointly learns navigation decisions and geometric state evolution. PoseVLN organizes …
 
-### 22. M-CROSS: A Multisensor Simulation Dataset for SLAM across Water--Land Transitions
-- **2611.19765** · 2026-11-15 · score 7.0 · topics: SLAM
-- Yan Dong, Tianyi Wu, Junyu Yang et al.
-- match: lidar, slam, dataset
-- https://arxiv.org/abs/2611.19765
-- comment: Submitted to ICRA 2027
-> Water--land cross-domain robots require continuous localization across land, transition and underwater phases, where sensor characteristics and availability change abruptly. Existing datasets and conventional metrics are not designed to capture transition-induced degradation and failures. We present \textbf{M-CROSS}, to the best of our knowledge, the first multisensor simulation dataset and benchmark for SLAM across continuous water--land transitions. It provides synchronized LiDAR, sonar, stereo camera, IMU, DVL, and depth measurements; 6DoF pose ground truth; sensor-wise medium-state annotations; and medium-dependent sensor degradation models. We establish a transition-aware protocol …
+### 21. Physicl Scenes: An Artist-created 3D Dataset for Learning Perception and Action
+- **2611.33137** · 2026-11-24 · score 8.0 · topics: Mobile Manipulation
+- Yueh-Cheng Liu, Snehal Jauhri, Matthias Nießner et al.
+- match: mobile manipulat, vision-language, dataset
+- https://arxiv.org/abs/2611.33137
+- comment: Project: https://liu115.github.io/physicl video: https://youtu.be/UgyQFQSU-oc
+> We present Physicl Scenes, a high-quality artist-created and curated dataset of 6,499 3D scenes spanning household rooms, public interiors, and outdoor spaces. The dataset combines detailed geometry, physically based materials, and carefully composed environments with object- and part-level semantic annotations, providing rich, joint supervision for visual and embodied learning. We demonstrate its value as training data across inverse rendering, 3D reconstruction, scene understanding, and mobile manipulation. Across these tasks, training state-of-the-art methods with our scenes improves performance over alternative synthetic datasets. In addition, we introduce a mobile manipulation …
 
-### 23. Leaning Over to Reach Far-Away Objects
-- **2611.19100** · 2026-11-14 · score 7.0 · topics: Localization
-- Allen Devaraj, William Xie, Nikolaus Correll
-- match: fiducial, planning, real-world
-- https://arxiv.org/abs/2611.19100
-- comment: 8 pages, 9 figures, 1 table. Under review at ICRA 2027. Videos and code at https://h12leaner.github.io/
-> We study supported reaching to extend a humanoid robot's workspace by bracing against the environment for stabilization using a straightforward yet capable whole-body model predictive control (MPC) approach, exclusively with local sensing and fiducial markers. While typical solutions for whole body humanoid control aim at avoiding or accommodating contact, contact is explicitly required to reach objects placed on surfaces far out of normal reach. We employ sampling-based MPC for whole-body leaning, bracing, reaching, and recovery on a Unitree H1-2 humanoid. The controller runs in real-time at 34 Hz on a laptop, transfers sim-to-real, extends reach by about 50 cm beyond the unbraced standing …
+### 22. DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation
+- **2611.32683** · 2026-11-24 · score 8.0 · topics: Mobile Manipulation
+- Yunzi Wu, Sunyao Zhou, Xiaotao Zhang et al.
+- match: mobile manipulat, benchmark
+- https://arxiv.org/abs/2611.32683
+- comment: 33 pages, 6 figures, 14 tables, including appendices
+> Robot teams can split workloads or combine complementary bodies, but only if each robot leaves the shared world in a state its teammate can use. Existing multi-robot benchmarks emphasize task allocation and skill sequencing, rarely testing whether the resulting physical states are usable. To evaluate collective physical capability, we introduce DeCoNav-Act, a benchmark for language-guided multi-robot mobile manipulation in a shared physics simulation. Its 350 homogeneous and 150 heterogeneous tasks, each verified by joint reference execution, span two coordination mechanisms: parallel workloads in shared space and physical dependencies in which one robot establishes a condition for a …
 
-### 24. Cognitive-Horizon Action Chunking: Memory-Guided Adaptive Reasoning for Embodied Navigation
-- **2611.25587** · 2026-11-19 · score 7.0 · topics: VLN & Embodied Nav
-- Weile Gong, Zijian Lu, Jiahao Zheng et al.
-- match: foundation model, navigation, benchmark
-- https://arxiv.org/abs/2611.25587 · code: https://github.com/phare111/chac
-- comment: Code: https://github.com/phare111/chac
-> Multimodal foundation models are advancing embodied navigation, but frequent inference incurs substantial computational cost. We present Cognitive-Horizon Action Chunking (CHAC), a training-free framework for memory-guided adaptive reasoning with a frozen navigation policy. Retained visual context, completion cues, and controller feedback determine the cognitive horizon, or how many cached waypoints the robot executes before refreshing its prediction. At the policy's stop request, local visitation history guides a bounded correction with at most one extra movement and no additional model calls. CHAC reduces vision-language model calls by 33.4% on HM3D-OVON and 64.7% on R2R-CE, with …
+### 23. ROAM-Bench: Evaluating Embodied Active Spatial Intelligence through Evidence Verification
+- **2611.33143** · 2026-11-24 · score 7.0 · topics: Localization
+- Xingjian Ran, Xiaoye Mo, Sihao Liu et al.
+- match: indoor, vision-language, benchmark
+- https://arxiv.org/abs/2611.33143
+- comment: Project page: https://rxjfighting.github.io/ROAM-Bench/
+> Embodied spatial intelligence requires agents to gather information through exploration and interaction, then use it to reason and act. Existing benchmarks insufficiently distinguish correct outcomes from completion of these task requirements. We introduce ROAM-Bench to evaluate these abilities under robot motion and collision constraints. Independent checks use simulation state and episode records to assess outcomes and task requirements, with stronger checks of geometry, coverage, or placement. It comprises 250 manually validated tasks across 11 types in five groups and 27 indoor environments, covering object and room search, counting, geometric judgments, direction reasoning, and …
 
-### 25. Learning to Move from and for Manipulation Policies: Spatializing Latent Action Representations for Goal-Pose-Free Mobile Manipulation
-- **2611.25366** · 2026-11-19 · score 7.0 · topics: Mobile Manipulation
-- Siyuan Zheng, Zhong Cao, Henry X. Liu
-- match: mobile manipulat, navigation
-- https://arxiv.org/abs/2611.25366
-- comment: 11 pages, 6 figures. Project website: https://zsiyuan-eng.github.io/M4M/
-> The success of manipulation policies is closely tied to the spatial relationship between the robot and the target object, as well as the task being performed, making the ability to adjust the robot's pose critical for successful execution. When the robot starts away from the task, such adjustments require coordinating navigation with local manipulation. Jointly training these capabilities incurs substantial computational and data costs, while navigating toward a predefined goal pose limits the flexibility needed to adapt to task-specific manipulation requirements. To address these challenges, we propose Learning to Move from and for Manipulation Policies (M4M), a framework that learns …
+### 24. Autonomous Vineyard Exploration using LiDAR Sensing: A Field Evaluation on Legged-Wheeled Quadruped Robot
+- **2611.34246** · 2026-11-25 · score 7.0 · topics: Navigation
+- Spencer Sweeney, Hongbo Li, Michael Ziegltrum et al.
+- match: lidar, navigation
+- https://arxiv.org/abs/2611.34246
+- comment: 5 pages, 5 figures, Agri-robotics Workshop @ICRA 2026
+> Autonomous navigation in vineyards presents significant challenges due to uneven terrain, sparse vegetation, and the repetitive geometric nature of vineyard rows. This paper evaluates a LiDAR-based autonomous exploration system deployed on a Unitree Go2 Wheeled quadruped robot. Our approach utilizes an iterative RANSAC-based line detection pipeline to identify vineyard rows and a finite-state navigation strategy to govern row selection and traversal. Field evaluations conducted at Denbies Vineyard (UK) demonstrate the system's ability to perform sustained autonomous row following, completing a 370m up-and-down traversal without intervention. We analyze the failure modes encountered, …
 
-### 26. Accord: Universal Online Metric Localization and Dense Mapping from one Camera and an IMU
-- **2611.25279** · 2026-11-18 · score 6.0 · topics: SLAM
-- Jaafar Mahmoud, Arthur Movsesyan, Cuong Huynh et al.
-- match: foundation model, slam, odometry, dataset
-- https://arxiv.org/abs/2611.25279
-> Dense metric mapping from a single camera and IMU remains challenging: visual-inertial odometry (VIO) provides metric motion but sparse geometry, whereas feed-forward depth models predict dense structure without ensuring metric scale. We present Accord, which constructs an accurate online dense metric map from any camera with an IMU. A VIO filter publishes metric poses, a depth foundation model conditioned on them predicts depth for short keyframe windows, and a factor graph fuses the resulting submaps. Recent work has explored several approaches to this problem. What is essential is the multi-view agreement (Accord), which is considered in SLAM as a source of geometric self-consistency. …
+### 25. A Hybrid Multi-Goal Path Planning Framework for Powered Wheelchairs in Dynamic Environments: From Simulation to Real-World Validation
+- **2611.28394** · 2026-11-20 · score 7.0 · topics: Navigation
+- Damla Leblebicioğlu, Ege Özgül, Taşkın Padır
+- match: lidar, planning, real-world
+- https://arxiv.org/abs/2611.28394
+- comment: This work is under review at the International Journal of Social Robotics. The manuscript extends arXiv:2610.42049 by introducing an elliptical wheelchair model
+> Autonomous powered wheelchairs (PWs) operating in human-centered environments must combine efficient multi-destination path planning with continuous collision avoidance strategies in the presence of static and dynamic obstacles. This study presents a hybrid framework integrating Traveling Salesman Problem (TSP)-based global task ordering, Potential-Field (PF) guidance, and local Rapidly-exploring Random Tree (RRT) and A-star (A*) planners. PF guidance transfers global path information to local planners, helping the robot stay aligned with the global path during obstacle avoidance. Local planning is enhanced with direction-aware, extended-neighborhood A* or RRT using environment-aware …
 
-### 27. Facet-SLAM: Real-Time Triangle Splatting SLAM
-- **2611.23935** · 2026-11-18 · score 6.0 · topics: SLAM
-- Edward Beng Wai Tan, Siew-Kei Lam
-- match: jetson, slam
-- https://arxiv.org/abs/2611.23935 · code: https://github.com/edward62740/Facet-SLAM
-> Dense SLAM systems based on 3D Gaussian splatting build maps that render photorealistically, but their surface geometry is poor, and obtaining a mesh requires extraction or fusion stages. Triangle splatting avoids this with surface primitives whose vertices can be triangulated directly into a connected mesh, yet SLAM with this representation has so far relied on photometric tracking, which is too slow for localization at sensor rate. We present Facet-SLAM, the first real-time triangle splatting SLAM system for RGB-D cameras. Fast geometric registration is the natural alternative, but it is not sufficient alone, since the mapper's optimization displaces triangles from the observed surface …
+### 26. AceVLN: Asynchronous Cloud Edge Deployment of VLNs via Latent Scheduling and Compensation
+- **2611.27255** · 2026-11-20 · score 7.0 · topics: VLN & Embodied Nav
+- Zihao Zheng, Hangyu Cao, Yulong Han et al.
+- match: edge deploy, navigation
+- https://arxiv.org/abs/2611.27255
+> Cloud--edge deployment enables asynchronous dual-system VLN on resource-constrained robots, but inference and communication delays cause latent mismatch and navigation errors. Existing adaptation methods reuse historical guidance but cannot provide updated navigation information when it becomes inadequate. We propose AceVLN, a training-free framework for active latent refresh and edge-side compensation. Our analysis reveals that action-relevant mismatch is concentrated in a compact Critical Subspace and can be tracked through fast-system feature drift. Critical Feature Drift Entropy reflects navigation sensitivity and guides adaptive refresh, while Critical Drift Continuity indicates when …
 
-### 28. OrthoMark: Place Recognition with Point-Anchored Orthographic Height Mark
-- **2611.20570** · 2026-11-16 · score 6.0 · topics: SLAM, Localization
-- Haichuan Li
-- match: lidar, slam, place recognition
-- https://arxiv.org/abs/2611.20570
-> LiDAR place recognition provides the loop closures of Simultaneous Localization and Mapping(SLAM). Perspective from Z-axis, a gravity-aligned scan is an orthographic map of the scene, and a revisit from another position and heading moves this map rigidly in the plane, a motion that a polar Fourier spectrum ignores and phase correlation recovers. Along the vertical, the heights of the returns describe the structures, but which heights are observed depends on the range, because the sensor's vertical field of view cuts nearby structures low; height thus misleads a global key, yet is decisive once two scans are aligned and compared cell by cell where they overlap. We present \method, a …
+### 27. End-to-End Image-Goal Navigation for Agile Quadrotors via Recurrent State Distillation
+- **2611.34046** · 2026-11-25 · score 6.0 · topics: SLAM
+- Simone Nascivera, Ismail Geles, Davide Scaramuzza
+- match: indoor, slam, navigation
+- https://arxiv.org/abs/2611.34046
+> Image-goal navigation asks a robot to reach the viewpoint of a target photograph without a map or goal pose. In three dimensions, this requires not only recognizing the goal but also estimating 3D displacement and generating continuous control actions to approach and settle at the target view. This is difficult because the same visual difference between current and goal image can require very different actions depending on the robot's velocity, yet monocular images alone reveal neither metric scale nor body motion. As a result, existing image-goal policies are limited to planar action spaces and rely on a state estimator for flight control. Policies that map directly from images to …
 
-### 29. RecallFlow: Episodic Memory as the Source Distribution of Generative Robot Policies
-- **2611.23731** · 2026-11-18 · score 6.0 · topics: Localization
-- Xuji Zhang, Qilin Zhong, Zichen Zhang et al.
-- match: relocalization, benchmark
-- https://arxiv.org/abs/2611.23731
-- comment: 17 pages, 7 figures, 17 tables
-> Diffusion and flow-matching policies have become a standard choice for visuomotor imitation learning, owing to their ability to model multimodal action distributions. In memory-dependent manipulation, the robot must act on information that is no longer visible. Existing methods feed the observation history to the policy as an additional condition, while action generation still starts from Gaussian noise. However, the policy must then pick out the relevant target from a long and redundant history, leading to spurious correlations and unreliable decisions as the memory load grows. Additionally, the initial noise carries no information about what the robot has seen, leaving generation without …
+### 28. GeLiFiSH: Recursive LiDAR Keypoint Estimation with Ground and Moving Object Segmentation
+- **2611.30402** · 2026-11-23 · score 6.0 · topics: SLAM
+- Nikolaos Stathoulopoulos, George Nikolakopoulos
+- match: lidar
+- https://arxiv.org/abs/2611.30402
+- comment: 8 pages, 3 figures, 3 tables, submitted
+> LiDAR registration and loop closure often rely on sparse keypoints, which must remain repeatable across sessions, viewpoints, and sensors. To handle differing scan patterns, detectors typically operate on accumulated submaps, which introduces latency and processes each submap independently, so repeated observations are never fused. Height-based detectors also reference structure to an estimated ground, so its inconsistency across sessions propagates into the keypoints. Moreover, dynamic objects leave ghost trails that can be mistaken for static structure. We present GeLiFiSH (Geometric LiDAR Filtering with Sequential Hypothesis testing), a learning-free filter that recursively estimates …
 
-### 30. CRA: Continuous Risk Assessment for Safety-critical Visual Navigation
-- **2611.22080** · 2026-11-17 · score 6.0 · topics: Navigation
-- Lihao Zheng, Ying Wu, Chen Jiang et al.
-- match: lidar, navigation, real-world
-- https://arxiv.org/abs/2611.22080
-- comment: Project page: https://isaac-restaurant-cra.cra-demos.workers.dev
-> Traditional safety-critical control methods often rely on predefined constraints that separate states into safe and unsafe regions. While recent studies have extended geometric safety toward semantic safety, real-world safety is rarely purely binary. The risk associated with an object or human can vary continuously with its physical properties, like motion, and interaction context; for example, a person carrying a heavy object or a hot object moving at high speed may require a different safety response from an ordinary static obstacle. In this paper, we propose a vision-based continuous risk assessment framework for safety-critical visual navigation. Our method uses RGB and LiDAR …
+### 29. Escapingthe instruction blackhole of vision-language-action policies via optimal-transport wormholes
+- **2611.34280** · 2026-11-25 · score 6.0 · topics: Localization
+- Xuetao Li, Chen Liu, Jing Wu et al.
+- match: vision-language
+- https://arxiv.org/abs/2611.34280
+> Vision-language-action (VLA) policies are trained to follow a fixed instruction, yet people change their minds while the robot acts. We identify the instruction black hole: once a VLA policy commits to a task, new instructions are absorbed and the robot completes the old task or freezes. We quantify it with a transmission ratio and an event horizon and prove it is a blind spot of static imitation, which cannot distinguish a policy that listens from a deaf one once the execution state reveals the task. We propose Wormhole, a training-free plug-in that relocates the robot instead of re-instructing it: optimal transport selects an approach-phase state of the new task, a rate-limited traversal …
 
-### 31. Hierarchical Admittance-Impedance Control for Mobile Manipulator Load Transfer
-- **2611.24771** · 2026-11-18 · score 6.0 · topics: Mobile Manipulation
-- Minghao Xu, Thushara Sandakalum, Christina Dao Wen Lee et al.
-- match: mobile manipulat
-- https://arxiv.org/abs/2611.24771
-- comment: Accepted at the International Symposium on Robotics Research (ISRR 2026); 5 figures
-> This paper presents a hierarchical admittance-impedance controller that combines an inner Cartesian impedance controller, an outer 6D admittance supervisor, and workspace-aware mobile-base assistance for guided load transfer. The method is motivated by assistive tasks such as airport baggage handling, where a robot should support a payload while a human worker guides its motion through small physical forces. Following an interaction-role interpretation of admittance and impedance, the torque-controlled Franka Research 3 manipulator behaves as a Cartesian impedance at the robot-object interface, providing compliant load support around a commanded equilibrium pose. At the human-facing …
+### 30. CableMoE: Harm-Regularized Mean-Residual Expert Fusion for Transmission-Corridor Segmentation
+- **2611.30859** · 2026-11-23 · score 6.0 · topics: Semantic & Language Maps
+- Shima Salehi
+- match: lidar, semantic map
+- https://arxiv.org/abs/2611.30859
+- comment: Submitted to IEEE TPEC 2027
+> Semantic mapping of transmission corridors benefits from heterogeneous LiDAR and image-guided predictors, but replacing a strong ensemble with a learned router can damage rare electrical assets. We introduce CableMoE, a post-hoc mixture of four frozen segmentation experts. Its deployable prediction is a calibrated residual around availability-aware probability averaging, while a harm penalty discourages extra loss on points that the mean already classifies correctly. A matched component study shows why each design choice is needed: an unconstrained learned mixture loses 1.032 mIoU points relative to probability mean, harm regularization restores 0.359 points at fixed capacity, and removing …
 
-### 32. Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation
-- **2611.22713** · 2026-11-17 · score 6.0 · topics: Mobile Manipulation
-- Lechen Zhang, Chenyuan Chen, Muxin Zhou et al.
-- match: mobile manipulat, foundation model
-- https://arxiv.org/abs/2611.22713
-> Currently, robots can learn whole-body loco-manipulation through scale: the strongest policies have billions of parameters and still need task-specific fine-tuning. Humans have limited processing capacity, yet learn and act efficiently through a body schema that organizes what they see and how they move. We introduce Body Schema Policy (BSP), an imitation learning policy that builds such a schema into the vision-action interface. Its latent body schema places joint and link tokens on the robot's kinematic tree, where learned screw motions carry features between links. Through body-queried vision, each body part retrieves its own visual evidence, which conditions the denoising of its …
+### 31. RoboThink: Let the Agent Think, Let the Policy Act
+- **2611.30111** · 2026-11-23 · score 6.0 · topics: Mobile Manipulation
+- Yunbei Zhang, Zijian Jin, Janet Wang et al.
+- match: mobile manipulat, vision-language
+- https://arxiv.org/abs/2611.30111
+- comment: This version was posted before the coauthors completed their review of the paper
+> Robot policies act in real time but fail without knowing why, whereas a reasoning agent that watches the robot can often tell what went wrong. Existing systems either hand the agent control, which takes minutes per episode, or let it send instructions. Yet a policy follows a new instruction only from a fresh start, since a half-finished task leaves it in states outside its training data. Nor can an instruction fix how the robot moves. If a drift keeps pulling the hand to the left, "push right, slightly" is not a task the policy has learned. We propose RoboThink, in which the agent thinks and the policy learns to act on the agent's guidance. An instruction channel tells the policy what to …
 
-### 33. Cooperative Mobile Manipulation using Learned Dynamical Systems
-- **2611.21198** · 2026-11-16 · score 6.0 · topics: Mobile Manipulation
-- Saray Bakker, Wendelin Böhmer, Javier Alonso-Mora
-- match: mobile manipulat
-- https://arxiv.org/abs/2611.21198
-- comment: Preprint version, 15 pages, 4 figures, 2 tables
-> Cooperative mobile manipulation requires robots to coordinate their motions while ensuring whole-body collision avoidance and preserving task-relevant behaviors. We propose CALDS (Cooperative Adaptation of Learned Dynamical Systems), a framework that enables mobile manipulators to adapt learned single-agent behaviors for coordinated execution. Building on individual dynamical systems (DSs) learned from demonstrations, CALDS enables cooperative adaptation through two key components: Cooperative Policy Selection, which identifies compatible combinations of learned policies, and Temporal Adaptation, which ensures collision-free cooperation while preserving the spatial structure and convergence …
+### 32. CADENCE: Sensor-GroundedWorld-Consistent Gaussian SLAM for Collaborative Mobile Reconstruction
+- **2611.34549** · 2026-11-25 · score 5.0 · topics: SLAM
+- Reshad Ul Karim, Abrar Samin, Md Rashad Al Hasan Rony
+- match: indoor, slam
+- https://arxiv.org/abs/2611.34549
+> Collaborative reconstruction with consumer phones promises faster and more complete indoor maps. However, heterogeneous devices introduce degraded observations and unreliable cross-device associations, so a single poor contributor or incorrect match can corrupt the shared Gaussian map. To address this, we propose \textbf{CADENCE}, a collaborative Gaussian simultaneous localization and mapping (SLAM) system that separates finding cross-device matches from deciding whether and how peer observations update the map. To find matches, a sensor-grounded regional memory summarizes committed observations and ranks candidate peer regions using appearance, relative pose, gravity, barometric altitude, …
 
-### 34. DEFDVO: Deformable Deep Visual Odometry for Equirectangular Images
-- **2611.19095** · 2026-11-14 · score 5.0 · topics: SLAM
-- Burak Sevsay, Egor Bondarev, Erkut Akdag
-- match: odometry, benchmark, real-world
-- https://arxiv.org/abs/2611.19095 · code: https://github.com/BurakSevsay/DEFDVO
-- comment: Accepted to WACV 2027
-> Omnidirectional ($360^\circ$) cameras capture the full surrounding scene in every frame, providing a strong advantage for visual odometry (VO) over pinhole sensors with a limited field of view. However, their equirectangular projection (ERP) introduces latitude-dependent distortion, an artificial seam at the image border, and a sampling bias toward the poles. Existing $360^\circ$ VO methods address these challenges only partially. DEFDVO closes this gap with a patch-based deep VO method that operates directly on ERP imagery, combining spherically initialized deformable feature extraction, end-to-end seam-aware estimation, and spherical-gradient patch selection. The deformable feature …
+### 33. ROVO: Robust Rotation-Only Visual Odometry for UAVs at Low and Moderate Altitudes
+- **2611.32475** · 2026-11-24 · score 5.0 · topics: SLAM
+- Xiaokai Song, Li Zhang, Xichao Teng et al.
+- match: slam, odometry, navigation
+- https://arxiv.org/abs/2611.32475 · code: https://github.com/sssxxxkkkk/ROVO
+> Image noise can confound rotation and translation estimates in monocular visual navigation for unmanned aerial vehicles (UAVs) at low and moderate altitudes, where even small perturbations may cause large errors in translation direction. Inspired by angular cues in long-range visual perception, we propose rotation-only visual odometry (ROVO) for monocular aerial imagery. ROVO estimates pairwise rotations from matched images, robustly averages them over overlapping windows, and aligns consecutive windows through shared frames. By retaining only orientation in the trajectory state, it prevents uncertain landmark depth from propagating to later estimates. In trajectory simulation, …
 
-### 35. One Affinity, Two Axes: Bidirectional Slot Attention for Iterative Aggregation across the Structure--Detail Spectrum in Visual Retrieval
-- **2611.24371** · 2026-11-18 · score 5.0 · topics: Localization
-- Zihang Wang, Wenkai Zhu, Lingdong Kong et al.
-- match: foundation model, place recognition, benchmark
-- https://arxiv.org/abs/2611.24371
-> Aggregating dense patch tokens into compact and discriminative global descriptors is central to visual retrieval. Although foundation models provide rich local features, existing aggregation heads still rely on single-pass mappings and lack an explicit mechanism to coordinate structural and fine-grained cues. Therefore, we propose Bidirectional Slot Attention (BiSA), which reformulates aggregation as an iterative coupled system. Cross-Axis Consensus (CAC) progressively refines learnable slots by interpreting a single shared token--slot affinity along two complementary axes. Along the competition axis, slots vie for each token under a temperature shared across all of them, determining token …
+### 34. BRINA: Bottom-Referenced Inertial Navigation with AKAZE, a Sonar SLAM for Autonomous Marine Vehicles
+- **2611.27817** · 2026-11-20 · score 5.0 · topics: SLAM
+- Adolfo Damiano Cafaro, Patrizio Mariani, Roberto Galeazzi
+- match: slam, odometry, navigation
+- https://arxiv.org/abs/2611.27817
+> Forward-looking sonar (FLS) provides reliable underwater perception where optical sensing is limited, but its use for navigation is hindered by the unobserved elevation of each return. As a result, motion estimated directly from sonar images suffers from an unknown metric scale that is commonly resolved using a Doppler velocity log (DVL). We present BRINA (Bottom-Referenced Inertial Navigation with AKAZE), a sonar-inertial SLAM system for marine vehicles that uses the FLS as its only exteroceptive sensor. BRINA estimates the sonar altitude from the first seabed return in each beam and uses it to project matched features onto the seabed, providing metric odometry without a DVL. We further …
 
-### 36. Beyond Easy Clients: Difficulty- and Improvement-Aware Aggregation for Federated Reinforcement Learning in Robot Navigation
-- **2611.25637** · 2026-11-19 · score 5.0 · topics: Navigation
-- Ye Lin Tun, Chu Myaet Thwal, Eui-Nam Huh et al.
-- match: warehouse, navigation
-- https://arxiv.org/abs/2611.25637
-- comment: 12 pages, 8 figures, 5 tables
-> Federated reinforcement learning enables a fleet of robots to jointly learn a shared navigation policy without exchanging raw experience. In practice, however, the robots rarely operate in the same conditions: an open aisle is far easier to navigate than a cluttered room, and takes less learning to master. Standard federated aggregation rules ignore this. Uniform averaging weights every client equally, whether or not it is still learning, and weighting by episode return is worse, since easy environments permit high returns by construction. Both failures stem from what we call the \emph{plateau problem}: once a client masters its environment, its updates carry little new information even …
+### 35. BO-COMM: Bidirectional Optical System for Simultaneous Localization and Communication in Swarm Robotics
+- **2611.29044** · 2026-11-21 · score 5.0 · topics: Localization
+- Cheng Hu, Haotian Wu, Qi Lin et al.
+- match: fiducial
+- https://arxiv.org/abs/2611.29044
+> Swarm robotics experiments need to track where robots are, know what state each robot is in, and feed environmental information back to them. Reporting states over a shared radio channel can suffer from contention as the number of robots grows, while static fiducial markers provide pose but cannot report changing states. We present BO-COMM, a bidirectional optical system that observes pose and state through one camera and returns environmental cues through light. Each Colias IV robot, fitted with a CEU-PLUS extension unit, carries a ring of 12 LEDs: a five-bit marker encodes heading, and the remaining seven bits display one of 52 state codes. An overhead camera locates robot centers by …
 
-### 37. Navigating Robots from Unknown and Uncalibrated Exocentric Cameras via Map Estimation
-- **2611.23894** · 2026-11-18 · score 5.0 · topics: Navigation
-- Raul Steinmetz, Raphael Druon, Yusuke Yoshiyasu et al.
-- match: indoor, navigation, benchmark
-- https://arxiv.org/abs/2611.23894
-- comment: 8 pages, 4 figures
-> Exocentric cameras, mounted on walls or ceilings in indoor environments, offer wider vantage points and are less easily occluded than robot-mounted cameras, making them an appealing alternative for perception in robot navigation algorithms. Previous methods that use such cameras, however, require their pose and intrinsics to be known before deployment, demanding calibration that is time-consuming, requires specialized personnel, and must be repeated whenever a camera moves or a new room is navigated. We propose Robot-centric Obstacle Maps from Unknown and uncalibrated eXocentric cameras (ROMUX), an agent that navigates a robot toward point goals while avoiding obstacles using exocentric …
+### 36. Autonomous UAV Navigation in an Unknown Environment via Multi-Trajectory Model Predictive Control
+- **2611.30463** · 2026-11-23 · score 5.0 · topics: Navigation
+- Danilo Saccani, Lorenzo Fagiano
+- match: lidar, navigation
+- https://arxiv.org/abs/2611.30463
+> A novel model predictive control (MPC) formulation, named multi-trajectory MPC (mt-MPC), is presented and applied to the problem of autonomous navigation of an unmanned aerial vehicle (UAV) in an unknown environment. The UAV is equipped with a LiDAR sensor, providing only a partial description of the surroundings and resulting in time-varying constraints as the vehicle navigates among the obstacles. The control system layout is hierarchical: the low-level loops stabilize the vehicle's trajectories and track the set-points commanded by the high-level, mt-MPC controller. The latter is required to plan the UAV trajectory trading off safety, i.e. to avoid collisions with the uncertain …
 
-### 38. Beyond Episodic Recall: Experience-to-Knowledge Evolution for Lifelong Embodied Navigation
-- **2611.22321** · 2026-11-17 · score 5.0 · topics: VLN & Embodied Nav
-- Weitao An, Chenghao Xu, Xu Yang et al.
-- match: multi-floor, navigation
-- https://arxiv.org/abs/2611.22321
-> Lifelong embodied navigation requires agents to accumulate experience through continuous interaction and reuse it for subsequent goal searches. Existing memory-enhanced methods typically retain historical observations or construct structured scene representations. However, storing observations or high-dimensional semantic embeddings incurs growing storage costs. Meanwhile, structured representations support retrieval and semantic reasoning but do not explicitly evolve accumulated experience into environment-specific knowledge. To address these limitations, we propose Experience-Evolving Memory (EvoNav), a novel two-timescale memory framework. It organizes semantic observations, spatial …
+### 37. Seeing Together, Acting Apart: Shared Environmental Understanding for Multi-Robot Navigation
+- **2611.30310** · 2026-11-23 · score 5.0 · topics: Navigation, VLN & Embodied Nav
+- Haihong Hao, Lei Chen, Mingfei Han et al.
+- match: vision-language, navigation
+- https://arxiv.org/abs/2611.30310
+- comment: NeurIPS 2026
+> Multi-robot embodied systems are typically designed to collaborate by coordinating actions, sharing trajectories, or learning joint policies. We ask a complementary question: can collaboration emerge before decision-making, by first building a shared understanding of the environment? We introduce Shared Environmental Understanding, a policy-agnostic representation that aggregates partial egocentric observations from multiple robots into a shared latent world model. This shifts collaboration from the policy space to the representation space, enabling decentralized decision-making with shared environmental context. To this end, we propose Shared Environment Encoding and Retrieval (SEER), a …
 
-### 39. Evaluating Language Models as Spatial Priors for Object-Goal Navigation
-- **2611.18123** · 2026-11-13 · score 5.0 · topics: VLN & Embodied Nav
-- Jun Miura
-- match: llm, navigation
-- https://arxiv.org/abs/2611.18123
-> Semantic exploration methods for object-goal navigation use large language models (LLMs) to score how strongly a target object is associated with a room type or with a nearby object. This paper considers obtaining from the LLM a spatial prior instead: a distribution over the position of the target in a room. We evaluate whether two open-weight LLMs, Qwen3.5-27B and Gemma-4-31B-it, can provide such a prior. Using real room layouts from CubiCasa5K and ScanNet, we measure the likelihood the models assign to real and perturbed layouts, and the layouts they generate. The object frequencies and room sizes of the generated rooms follow the room type, but the proximity of the objects to the walls …
+### 38. MobileNeTTT: a Lightweight DNN-based Time-To-Transit Estimator for Visual Navigation
+- **2611.29454** · 2026-11-22 · score 5.0 · topics: Navigation
+- Chiara Boretti, Philippe Bich, Manuel Morteo et al.
+- match: foundation model, navigation
+- https://arxiv.org/abs/2611.29454
+- comment: 9 pages, 8 figures. Under review at IEEE Robotics and Automation Letters (RA-L)
+> Time-to-Transit (TTT) is a perceptual cue, proxy for depth, that can be computed in the visual cortex, allowing animals to estimate the time remaining to move past features in the environment. We show how TTT can be estimated and used for bio-inspired navigation of a mobile robot equipped with a monocular camera. The paper describes a lightweight neural network estimation method, named MobileNeTTT, that (1) uses the full field of view and provides a rich array of visual feature TTT estimates; (2) is relatively insensitive to camera rotation; and (3) automatically adjusts to the geometry of the path and the presence of obstacles. Because TTT is a coarse visual cue, it is far simpler to use …
 
-### 40. WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning
-- **2611.21143** · 2026-11-16 · score 4.0 · topics: SLAM
-- Hongyu Ma, Hairong Qu, Shiqi Zhao et al.
-- match: slam, odometry, dataset, real-world
-- https://arxiv.org/abs/2611.21143
-> Human manipulation data are widely used to train robots for human-like dexterity. However, low-cost, large-scale collection in the wild remains challenging. Existing methods remain limited in geometrically grounded metric-scale reconstruction, real-world generalization and inference speed. We present WinDEX, integrating (1) geometric-temporal optimization for metric 3D hand annotation from in-the-wild egocentric stereo videos, combined with visual-inertial SLAM for world-frame reconstruction; (2) WinDEX-Net, an end-to-end, fisheye-native network combining calibrated stereo, local detail and temporal context, with a data-model flywheel of model-assisted annotation and retraining; (3) …
+### 39. A Simple Yet Effective Agent for Open-World Aerial Object Search
+- **2611.34115** · 2026-11-25 · score 5.0 · topics: VLN & Embodied Nav
+- Jitai Hao, Liangxing Yang, Zhenyang Li et al.
+- match: vision-language, navigation, benchmark
+- https://arxiv.org/abs/2611.34115
+- comment: 20 pages, 10 figures
+> Open-world aerial object search methods often rely on persistent spatial maps, learned world models, or task-specific policy training. To examine how far a minimal, training-free design can go, we introduce SimpleUAV, an agent built around a frozen, off-the-shelf vision-language model (VLM). SimpleUAV separates current-view target assessment from history-conditioned action selection, combining fresh candidate evidence with lightweight search context. Local geometry converts visual selections into bounded straight-line movements, depth-based checks halt blocked segments, and measured execution feedback guides subsequent decisions. This closed loop sustains search without persistent spatial …
+
+### 40. Verify then Steer: Progress Hallucination-Aware Recovery for Continuous Vision-and-Language Navigation
+- **2611.32400** · 2026-11-24 · score 5.0 · topics: VLN & Embodied Nav
+- Jiewen Hou, Guanxiang Qi, Meina Kan et al.
+- match: vision-language, navigation
+- https://arxiv.org/abs/2611.32400
+> Vision-and-Language Navigation (VLN) requires an agent to follow language instructions to reach a target in an unseen 3D environment. However, existing methods still struggle to recover from route deviations at test time. We investigate this limitation through the lens of instruction progress, and trace it to a phenomenon we term progress hallucination: agents misinterpret off-route observations as evidence of task progress, causing their internal instruction progress to advance beyond the actual task stage and hindering recovery based on earlier sub-instructions. To address this failure mode, we propose PHAR (Progress Hallucination-Aware Recovery), a test-time recovery framework following …
 
 ## Các bài còn lại (chỉ tiêu đề)
-- [4.0] Mapping the Wind to Find the Source: Online Physics-Informed Gas Source Localization with Mobile Robots — 2611.25067
-- [4.0] FlowRow: Learning Navigation Behaviors in Agricultural Environments with Long-Horizon Goal-Conditioned Flow Matching Policies — 2611.21035
-- [4.0] Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot — 2611.18855
-- [4.0] JointGV: Structure-Aware Correction of Visual World Models with Parallel Graph Dynamics for Long-Horizon Modeling — 2611.22543
-- [3.3] FG-GraphBench: Benchmarking and Enhancing Fine-Grained Visual Understanding with Multimodal Scene Graphs — 2611.25408
-- [3.0] Stereo Visual Odometry with In-the-Loop Geometric Feed-Forward Models Towards Dense Metric Mapping — 2611.25445
-- [3.0] JEPA4R: Embodied JEPA World Models with 4D Point Planning — 2611.19771
-- [3.0] Passage-Focused Soft Coordination for Hierarchical Multi-Robot Navigation in Bottleneck Environments — 2611.18877
-- [3.0] Remember, Replay, Adapt: Learning from Past Experience in Online Vision-and-Language Navigation — 2611.19901
-- [3.0] Toward Planning Representations That Separate Task Structure from Visual Content — 2611.19621
-- [2.0] Proprioceptive Simultaneous Base and Terrain Elevation Estimation for Legged Robot Locomotion — 2611.24310
-- [2.0] A Geometric Observer for Visual-Inertial Odometry using Optical-Flow Constraints — 2611.20098
-- [2.0] Fuzzy Explainable Continual Hierarchical Reinforcement Learning for Robotic Navigation — 2611.20427
-- [2.0] VLN-Flash: Parallel Action Decoding with Adaptive Execution for Vision-and-Language Navigation — 2611.19287
-- [1.5] Emerging Vertical Power Delivery in AI Data Centers: Challenges and Solutions — 2611.21982
-- [1.5] MaskSCD: Bitemporal Mask Classification for Semantic Change Detection in Remote Sensing Images — 2611.18350
-- [1.0] Pressure Drop: Gravity Vector Estimation from a Distributed Barometric Pressure Sensor Array — 2611.23120
-- [1.0] RoboDx: Repair and Diagnosis of Faults in Robot Software — 2611.23816
-- [1.0] AlphaTruck: A Platform for High-Speed Off-Road Autonomy on Unstructured Terrain — 2611.19730
-- [1.0] PSK: A Matrix-Free Single-Loop Method for K-Level Physics-Based Control — 2611.19660
-- [0.9] EfficientVPR: Toward Efficient Visual Place Recognition via Scene-Aware Prompt Tuning and Adaptive Feature Enhancement — 2611.22506
-- [0.9] Selective Sensor Acquisition for Multimodal Place Recognition — 2611.20730
-- [0.3] SoU-RHS: Bayesian Structured Sparsity for Compact Architecture Recovery in CNNs — 2611.24166
-- [0.3] Explainable Federated Learning via Global-Local Attribution Alignment — 2611.20445
-- [0.0] Fixing the Last Mile: Failure-Aware Image Restoration with Region-Specific Guidance — 2611.26456
-- [0.0] Efficient Multi-View Generation with Iterative Global-Local Proxy Attention — 2611.20703
-- [0.0] Cooperative Transport of Unknown Objects by Distributed Effort Regulation in Multi-agent Systems — 2611.19731
-- [0.0] Hydrodynamics of robotic micro-swimmers in confinement — 2611.24631
-- [0.0] Continuous Noisy-Loop Models — 2611.24213
-- [0.0] Training Language Models for Introspective Oversight — 2611.23365
+- [5.0] GlanceNav: Efficient Vision-and-Language Navigation with Streaming Memory and Counterfactual Rewind — 2611.30900
+- [5.0] NavDecision: Parallel Multi-Step Action Prediction with Persistent Self-Referential Learning for Vision-and-Language Navigation — 2611.28796
+- [5.0] NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation — 2611.27499
+- [5.0] Self-supervised quality evaluation of grid maps without ground truth — 2611.32550
+- [5.0] ACAP: Asynchronous Coding Agents for Efficient Robot Control — 2611.31205
+- [5.0] $γ$-Scape: An Agent-Centric World for Mobile Embodied Intelligence — 2611.27306
+- [4.0] AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System — 2611.32523
+- [4.0] MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References — 2611.34932
+- [4.0] TANDEM: Temporal Anchor Densification With Reliability-Aware Memory for Lightweight Sparse Depth Completion in Endoscopic Robotic Navigation — 2611.31922
+- [3.3] 3D CoCa v3: Contrastive Learners with Scene Graphs for Urban Scene Understanding — 2611.33835
+- [3.0] EgoSurgHands: An Egocentric 3D Hand Pose Dataset & Benchmark for Open Surgery Training — 2611.27101
+- [3.0] RoboCap-10k: A Metrically Accurate Egocentric Dataset for Robot Learning — 2611.26916
+- [3.0] ObsBridge: Observation-Grounded Conditioning for Ego Trajectory Prediction — 2611.32447
+- [3.0] Beyond Before-and-After Images: Evaluating Temporal Grounding in a Lightweight VLM for Disaster Assessment — 2611.32022
+- [3.0] ViewAgent3D: A Training-Free Multi-View Pipeline for 3D Scene Understanding — 2611.28673
+- [3.0] DGC-Net: A Depth-Geometric Conditioning Network for Projection-Supervised OCTA Segmentation — 2611.27854
+- [3.0] Fix Where It Fails: Root-Cause-Guided Agentic Harness Optimization for Scene Graph Generation — 2611.27529
+- [3.0] WorldWeave: Rethinking Embodied Navigation through Cross-Task World Modeling — 2611.28553
+- [3.0] NavTTT: Adaptive Parametric Memory via Hierarchical Test-Time Training for Vision-and-Language Navigation — 2611.27219
+- [3.0] MRCT: An Object-Centric Two-Layer Control Architecture for Heavy-Payload Multi-Robot Transportation — 2611.32502
+- [2.7] Xtream: An Explicit Metric State for Large-Scale Streaming Reconstruction — 2611.31757
+- [2.4] DisSparse: Pipelined Top-$p$ Sparse Attention for Long-Context LLM Serving — 2611.28522
+- [2.4] Graph2Scene: Relation-Aware Text-to-Image Generation with Graph-Guided Diffusion Model — 2611.30964
+- [2.1] Visual-State Graph Memory for Streaming Video Understanding — 2611.32369
+- [2.0] ProManO: Beyond Sim(3) for Metric Upgrade of Feed-Forward Geometry with Visual-Inertial Anchors — 2611.34480
+- [2.0] GravHMR: Coupling SLAM and Human Mesh Recovery in a Shared Gravity Frame — 2611.29614
+- [2.0] Reference-Model-Guided Distributed MPC for UAV Swarm Formation Flying Under Switching Directed Graphs — 2611.34540
+- [2.0] Anytime-Valid Sequential Verification for Sensing-Efficient Robot Navigation under Perception Uncertainty — 2611.34764
+- [2.0] Inject, Encode, Navigate: Feature-Wise Time Injection for Rectified Flow with Bidirectional Feature Encoding — 2611.27179
+- [1.8] RoomTokens: Masked Diffusion over Structured Tokens for Indoor Scene Synthesis — 2611.30219
+- [1.2] Off the Driven Path: Transferable Road Understanding in Driving VLAs — 2611.33878
+- [1.2] Collaborative Language Models for Semantic IoT Data Processing: Validation through Zero-Shot Human Activity Recognition — 2611.33411
+- [1.2] CineAct: Interaction-State Agents for Playable, Branching Film Generation — 2611.30613
+- [1.2] Gaze Graphs: A Scene-Level Representation of Visual Attention in the Operating Room — 2611.28901
+- [1.0] View Management with Gaussian Placement and Opacity Regularization for Online 3DGS — 2611.32025
+- [1.0] Geometric Acceleration Obstacles: Physical Boundary Structure and Affine Safety Certificates — 2611.34586
+- [1.0] Learning When a Robot Should Ask For Help: Adaptive Intervention Requests in Human-Robot Teaming — 2611.31925
+- [0.9] Beyond Logits: Coherent Hallucination Mitigation via Attention Contrastive Decoding — 2611.34207
+- [0.9] From Safety-Driven Redundancy to Value-Driven Architecture: An ODD-Based Rationalization Framework for Level 4 Autonomous Vehicles — 2611.32960
+- [0.9] Star Panoptic Quality: Selectively Evaluating Split and Merged Instances — 2611.27913
+- [0.6] $μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents — 2611.34920
+- [0.6] WaXup: Weight Averaging of Experts as Data Augmentation for Robust Introspection — 2611.27353
+- [0.3] WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion — 2611.34810
+- [0.3] Marginal-Cost Clustering for Courier Dispatch: A Parallel Decomposition for Pickup and Delivery with Time Windows and Fleet Sizing — 2611.31085
+- [0.3] KGLP-Net: Kalman-Reliable Global--Local Learning With Group Fisher Pruning for Hyperspectral Image Classification — 2611.29944
+- [0.3] Are Web Agents Still Detectable? Stress-Testing Bot Defenses with Coordinated Evasion — 2611.31962
+- [0.0] Tissot indicatrix for location encoders: Characterizing local distortion in learned geographic embeddings — 2611.29249
+- [0.0] Semantic State Reading for Joint Image-Semantic Diffusion Transformers — 2611.34279
+- [0.0] What Is Redundant at High Resolution? Efficient Attention and Feed-Forward Design for All-in-One Image Restoration — 2611.33636
+- [0.0] Geo-SMILE: Statistical Model-Agnostic Interpretability with Local Explanations for Geospatial Machine Learning — 2611.31731
+- [0.0] Design of a Compact Cable-driven 4-DoF Salamander Robotic Limb with Large Range of Motion and High Load Capacity — 2611.30026
+- [0.0] Ref2Light: From One Image to Interactive Glasses-Free 3D Characters — 2611.29678
+- [0.0] SuperFine3D: Efficient Global-Local Recursive Refinement for Extremely Detailed 3D Geometry Generation — 2611.29630
+- [0.0] Fuzzy e-Means: Fuzzy c-Means on Large Data with Moving-Average Mini-Batch Updates — 2611.29241
+- [0.0] AlignHand: Multi-View Hand Reconstruction from a Frozen Monocular Prior — 2611.28979
