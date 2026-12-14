@@ -38,5 +38,15 @@
   "Semantic & Language Maps": 16,
   "VLN & Embodied Nav": 25,
   "_total_new": 109
+ },
+ "2026-W51": {
+  "Failure & Safety": 2,
+  "Localization": 0,
+  "Mobile Manipulation": 8,
+  "Navigation": 10,
+  "SLAM": 26,
+  "Semantic & Language Maps": 22,
+  "VLN & Embodied Nav": 23,
+  "_total_new": 84
  }
 }

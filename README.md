@@ -2,34 +2,34 @@
 
 Tự động cập nhật mỗi tuần các bài arXiv mới về SLAM / Localization / Navigation / Semantic maps, lọc và chấm điểm theo `research_profile.md` + `config.yaml`. Digest đầy đủ: [`digest/latest.md`](digest/latest.md).
 
-**Cập nhật: 2026-W49** · tổng số bài trong kho: 362
+**Cập nhật: 2026-W51** · tổng số bài trong kho: 446
 
 ## Số bài theo topic
 | Topic | Tuần này | TB 4 tuần trước | Δ |
 |---|---:|---:|---:|
-| SLAM | 22 | 18.0 | +22% |
-| Localization | 17 | 20.3 | -16% |
-| Navigation | 20 | 15.7 | +28% |
-| Semantic & Language Maps | 16 | 13.0 | +23% |
-| VLN & Embodied Nav | 25 | 12.3 | +103% |
-| Failure & Safety | 1 | 3.3 | -70% |
-| Mobile Manipulation | 15 | 8.7 | +73% |
+| SLAM | 26 | 19.0 | +37% |
+| Localization | 0 | 19.5 | -100% |
+| Navigation | 10 | 16.8 | -40% |
+| Semantic & Language Maps | 22 | 13.8 | +60% |
+| VLN & Embodied Nav | 23 | 15.5 | +48% |
+| Failure & Safety | 2 | 2.8 | -27% |
+| Mobile Manipulation | 8 | 10.2 | -22% |
 
 ## Top 15 tuần này
 | # | Score | Title | Code |
 |---:|---:|---|---|
-| 1 | 23.0 | [Trustworthy and Efficient Map-Free LiDAR Localization via Scan-Pose Alignment and Flow-Matching](https://arxiv.org/abs/2612.05240) | [link](https://github.com/HaozeChang/VeLoc-SPAR) |
-| 2 | 18.0 | [LP-LIL: Tightly-Coupled LiDAR-Inertial Localization on Prior Maps with Landmark-Pair Global Relocalization](https://arxiv.org/abs/2611.41363) |  |
-| 3 | 16.0 | [MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation](https://arxiv.org/abs/2611.41642) |  |
-| 4 | 15.0 | [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981) |  |
-| 5 | 13.0 | [Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes](https://arxiv.org/abs/2612.06255) |  |
-| 6 | 13.0 | [Subterra: An Open-Source Validated Benchmark for GNSS-Denied Tunnel Navigation](https://arxiv.org/abs/2611.38817) |  |
-| 7 | 13.0 | [From Demonstrations to Symbolic Planning: Robotic Scene Graph Generation via Symbolic-Consistent Temporal Abstraction](https://arxiv.org/abs/2612.01741) |  |
-| 8 | 13.0 | [AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment](https://arxiv.org/abs/2612.03001) | [link](https://github.com/XuPeng23/AeroVLA) |
-| 9 | 12.0 | [RACE: Real-Time Adaptive Camera Calibration via Control Theory](https://arxiv.org/abs/2612.02807) |  |
-| 10 | 11.0 | [UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions](https://arxiv.org/abs/2612.05393) |  |
-| 11 | 11.0 | [Anchorless Robot SLAM with UWB Radar: Per-Reflection AoA and Metric Loop Closure](https://arxiv.org/abs/2612.01307) |  |
-| 12 | 11.0 | [KeyLoc: Keypoints, Not Gaussians, as Landmarks for Visual Relocalization](https://arxiv.org/abs/2612.05821) |  |
-| 13 | 11.0 | [Learning Geometry-Aware Spatio-Temporal Representations for Depth-Enhanced Visual Relocalization](https://arxiv.org/abs/2611.38215) |  |
-| 14 | 11.0 | [NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation](https://arxiv.org/abs/2612.05398) |  |
-| 15 | 11.0 | [SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.04110) |  |
+| 1 | 16.0 | [Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification](https://arxiv.org/abs/2612.17922) |  |
+| 2 | 16.0 | [AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981) |  |
+| 3 | 14.0 | [SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM](https://arxiv.org/abs/2612.14392) |  |
+| 4 | 13.0 | [From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots](https://arxiv.org/abs/2612.11650) | [link](https://github.com/Travimadox/SANA-map) |
+| 5 | 13.0 | [STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory](https://arxiv.org/abs/2612.11683) | [link](https://github.com/iLearn-Lab/NeurIPS26-STEMFly) |
+| 6 | 12.0 | [ZETA-NAV: Zero-Shot Traversability-Aware Navigation for Uncertain Off-Road Environments](https://arxiv.org/abs/2612.18174) |  |
+| 7 | 12.0 | [UruBots RoboCup@Home 2027 Team Description Paper](https://arxiv.org/abs/2612.17670) |  |
+| 8 | 12.0 | [RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs](https://arxiv.org/abs/2612.14646) |  |
+| 9 | 11.0 | [MobileRUA: An Agent Framework for Household Mobile Manipulation](https://arxiv.org/abs/2612.14377) | [link](https://github.com/kaname-madoka18/MobileRUA) |
+| 10 | 11.0 | [Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data](https://arxiv.org/abs/2612.14077) |  |
+| 11 | 11.0 | [Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models](https://arxiv.org/abs/2612.09378) |  |
+| 12 | 11.0 | [FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments](https://arxiv.org/abs/2612.12106) |  |
+| 13 | 11.0 | [GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation](https://arxiv.org/abs/2612.11564) |  |
+| 14 | 10.0 | [Active Scene Graphs in CORTEX: a probabilistic cognitive architecture designed around active inference](https://arxiv.org/abs/2612.17694) |  |
+| 15 | 10.0 | [HSGC-Explore: Incremental Hierarchical Scene Graph Completion for Embodied Exploration](https://arxiv.org/abs/2612.12086) |  |
