@@ -40,13 +40,13 @@
   "_total_new": 109
  },
  "2026-W51": {
-  "Failure & Safety": 2,
-  "Localization": 0,
-  "Mobile Manipulation": 8,
-  "Navigation": 10,
-  "SLAM": 26,
-  "Semantic & Language Maps": 22,
-  "VLN & Embodied Nav": 23,
-  "_total_new": 84
+  "Failure & Safety": 7,
+  "Localization": 23,
+  "Mobile Manipulation": 20,
+  "Navigation": 20,
+  "SLAM": 45,
+  "Semantic & Language Maps": 35,
+  "VLN & Embodied Nav": 34,
+  "_total_new": 166
  }
 }
