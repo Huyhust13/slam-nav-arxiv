@@ -2,34 +2,34 @@
 
 Tự động cập nhật mỗi tuần các bài arXiv mới về SLAM / Localization / Navigation / Semantic maps, lọc và chấm điểm theo `research_profile.md` + `config.yaml`. Digest đầy đủ: [`digest/latest.md`](digest/latest.md).
 
-**Cập nhật: 2026-W51** · tổng số bài trong kho: 528
+**Cập nhật: 2026-W52** · tổng số bài trong kho: 612
 
 ## Số bài theo topic
 | Topic | Tuần này | TB 4 tuần trước | Δ |
 |---|---:|---:|---:|
-| SLAM | 45 | 19.0 | +137% |
-| Localization | 23 | 19.5 | +18% |
-| Navigation | 20 | 16.8 | +19% |
-| Semantic & Language Maps | 35 | 13.8 | +155% |
-| VLN & Embodied Nav | 34 | 15.5 | +119% |
-| Failure & Safety | 7 | 2.8 | +155% |
-| Mobile Manipulation | 20 | 10.2 | +95% |
+| SLAM | 21 | 25.5 | -18% |
+| Localization | 12 | 19.8 | -39% |
+| Navigation | 13 | 18.2 | -29% |
+| Semantic & Language Maps | 10 | 18.2 | -45% |
+| VLN & Embodied Nav | 22 | 22.0 | +0% |
+| Failure & Safety | 3 | 3.2 | -8% |
+| Mobile Manipulation | 7 | 12.5 | -44% |
 
 ## Top 15 tuần này
 | # | Score | Title | Code |
 |---:|---:|---|---|
-| 1 | 30.0 | [QR Code Relocalization of Mobile Robots in 2D LiDAR Maps Using Depth-Based SVD Plane Normal Estimation](https://arxiv.org/abs/2612.24430) |  |
-| 2 | 20.0 | [Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation](https://arxiv.org/abs/2612.27440) |  |
-| 3 | 19.0 | [CROSS 2: Multi-Session Mapping with Change-Robust Relocalization](https://arxiv.org/abs/2612.23926) |  |
-| 4 | 17.0 | [IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity](https://arxiv.org/abs/2612.20084) |  |
-| 5 | 16.0 | [Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification](https://arxiv.org/abs/2612.17922) |  |
-| 6 | 16.0 | [AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981) |  |
-| 7 | 16.0 | [Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model](https://arxiv.org/abs/2612.20732) |  |
-| 8 | 15.0 | [NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.25045) |  |
-| 9 | 14.0 | [SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM](https://arxiv.org/abs/2612.14392) |  |
-| 10 | 13.0 | [STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory](https://arxiv.org/abs/2612.11683) | [link](https://github.com/iLearn-Lab/NeurIPS26-STEMFly) |
-| 11 | 13.0 | [From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots](https://arxiv.org/abs/2612.11650) | [link](https://github.com/Travimadox/SANA-map) |
-| 12 | 13.0 | [SemBridge: Shared Semantic Mapping for Navigation across Heterogeneous Robots](https://arxiv.org/abs/2612.22314) |  |
-| 13 | 13.0 | [Edge-based Pose Optimization for 3D Foundation Models Revisited](https://arxiv.org/abs/2612.18375) | [link](https://github.com/mattiadurso/EPO) |
-| 14 | 12.0 | [ZETA-NAV: Zero-Shot Traversability-Aware Navigation for Uncertain Off-Road Environments](https://arxiv.org/abs/2612.18174) |  |
-| 15 | 12.0 | [UruBots RoboCup@Home 2027 Team Description Paper](https://arxiv.org/abs/2612.17670) |  |
+| 1 | 24.0 | [Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation](https://arxiv.org/abs/2612.31680) |  |
+| 2 | 17.0 | [STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models](https://arxiv.org/abs/2612.35226) |  |
+| 3 | 16.0 | [NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements](https://arxiv.org/abs/2612.40204) |  |
+| 4 | 16.0 | [TriNav-UAV: Benchmarking Task-Dependent Behavior in Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.32189) |  |
+| 5 | 13.0 | [Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](https://arxiv.org/abs/2612.41457) |  |
+| 6 | 12.0 | [MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls](https://arxiv.org/abs/2612.39231) |  |
+| 7 | 12.0 | [Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs](https://arxiv.org/abs/2612.38771) |  |
+| 8 | 12.0 | [ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation](https://arxiv.org/abs/2612.38133) |  |
+| 9 | 11.0 | [Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming](https://arxiv.org/abs/2612.35217) |  |
+| 10 | 10.0 | [HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model](https://arxiv.org/abs/2612.41122) |  |
+| 11 | 10.0 | [Anytime Spatio-Semantic 3D Grounding for Online Navigation](https://arxiv.org/abs/2612.38041) |  |
+| 12 | 10.0 | [Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains](https://arxiv.org/abs/2612.31010) |  |
+| 13 | 10.0 | [Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution](https://arxiv.org/abs/2612.35640) |  |
+| 14 | 10.0 | [Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation](https://arxiv.org/abs/2612.29957) | [link](https://github.com/Haidarshow/Canvas-VLN) |
+| 15 | 9.0 | [LEVEL: Calibrating the LiDAR Elevation Offset to Suppress Vertical Drift in LiDAR Odometry](https://arxiv.org/abs/2612.34621) |  |
